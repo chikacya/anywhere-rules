@@ -1,7 +1,7 @@
 # NAME: ProxyGFW
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: GFW 代理集合
-# RULES: 7950
+# RULES: 7953
 # SKIPPED: 1
 # SKIPPED-TYPES: USER-AGENT=1
 # SOURCES:
@@ -286,6 +286,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, ai-wen.net
 2, ai.dev
 2, ai.studio
+2, aicu.cc
 2, aidc.com.tw
 2, aihub.top
 2, aiosearch.com
@@ -1421,6 +1422,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, dalianmeng.org
 2, daliulian.org
 2, danke4china.net
+2, danmakus.com
 2, danwei.org
 2, daolan.net
 2, daozhongxing.org
@@ -5412,6 +5414,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, southnews.com.tw
 2, sowers.org.hk
 2, soylent.com
+2, spacedesk.net
 2, spaceforce.mil
 2, spacex.com
 2, spankbang.com

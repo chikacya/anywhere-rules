@@ -1,13 +1,13 @@
 {
   "total_files": 49,
-  "total_rules": 154776,
+  "total_rules": 154846,
   "total_skipped": 76,
   "files": [
     {
       "name": "Reject",
       "description": "广告、恶意站点和跟踪拦截基础集合",
       "output_path": "common/Reject.arrs",
-      "rule_count": 6656,
+      "rule_count": 6723,
       "skipped_count": 1,
       "unsupported_types": {
         "AND": 1
@@ -78,7 +78,7 @@
       "name": "ProxyGFW",
       "description": "GFW 代理集合",
       "output_path": "common/ProxyGFW.arrs",
-      "rule_count": 7950,
+      "rule_count": 7953,
       "skipped_count": 1,
       "unsupported_types": {
         "USER-AGENT": 1
