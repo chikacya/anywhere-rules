@@ -2,8 +2,8 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: Geosite 中国大陆域名规则
 # GEOSITE-CODE: GEOLOCATION-CN
-# RULES: 5458
-# SOURCE-RULES: 5461
+# RULES: 5461
+# SOURCE-RULES: 5464
 # SKIPPED: 3
 # SKIPPED-TYPES: Regex=3
 # SOURCES:
@@ -68,8 +68,6 @@ routing = 1
 2, 123912.com
 2, 123952.com
 2, 123957.com
-2, 123juzi.com
-2, 123juzi.net
 2, 123pan.cn
 2, 123pan.com
 2, 123panpay.com
@@ -973,6 +971,9 @@ routing = 1
 2, chashebao.com
 2, chat.top
 2, chatglm.cn
+2, chatterfly.cn
+2, chatterfly.tencent.com
+2, chatterflycdn.com
 2, chaz.fun
 2, chazhengla.com
 2, chazidian.com
@@ -2006,6 +2007,7 @@ routing = 1
 2, gitcode.net
 2, gitee.com
 2, gitee.io
+2, giteeusercontent.com
 2, gitv.cn
 2, gitv.tv
 2, gjgbdszt.cn
@@ -4812,6 +4814,7 @@ routing = 1
 2, wooyun.org
 2, woozooo.com
 2, workbuddy.cn
+2, workbuddy.host
 2, workercn.cn
 2, worktile.com
 2, worldofship.cn
