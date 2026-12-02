@@ -2,8 +2,8 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: Geosite 中国大陆域名规则
 # GEOSITE-CODE: GEOLOCATION-CN
-# RULES: 5461
-# SOURCE-RULES: 5464
+# RULES: 5540
+# SOURCE-RULES: 5543
 # SKIPPED: 3
 # SKIPPED-TYPES: Regex=3
 # SOURCES:
@@ -131,6 +131,7 @@ routing = 1
 2, 310win.com
 2, 315che.com
 2, 315dian.com
+2, 315jiage.cn
 2, 3234.com
 2, 32r.com
 2, 3304399.com
@@ -153,6 +154,7 @@ routing = 1
 2, 360aiyi.com
 2, 360chou.com
 2, 360daikuan.com
+2, 360dlcdn.com
 2, 360doc.com
 2, 360huzhubao.com
 2, 360jie.com
@@ -167,6 +169,7 @@ routing = 1
 2, 360safe.com
 2, 360scdn.com
 2, 360shouji.com
+2, 360shuke.com
 2, 360sjyh.cn
 2, 360so.com
 2, 360sou.cn
@@ -287,7 +290,9 @@ routing = 1
 2, 52ppt.com
 2, 52youzai.com
 2, 52z.com
+2, 53inside.com
 2, 53kf.com
+2, 53zaixian.com
 2, 55.com
 2, 55555.ink
 2, 5566ua.com
@@ -349,6 +354,7 @@ routing = 1
 2, 7moor-fs1.com
 2, 7moor.com
 2, 7po.com
+2, 7road.com
 2, 7sef.com
 2, 7x24cc.com
 2, 7xdown.com
@@ -392,6 +398,7 @@ routing = 1
 2, 9553.com
 2, 95598.cn
 2, 95598pay.com
+2, 95ykf.com
 2, 962.net
 2, 9718.com
 2, 97ting.com
@@ -680,6 +687,8 @@ routing = 1
 2, baofeng.net
 2, baomitu.com
 2, baoxianshichang.com
+2, baoxuexi.cn
+2, baoxuexiedu.com
 2, baozou.com
 2, baozoumanhua.com
 2, base.api.my7v.com
@@ -875,6 +884,7 @@ routing = 1
 2, cardbaobao.com
 2, carnoc.com
 2, cas.cn
+2, casarte.com
 2, cbern.com.cn
 2, cbinews.com
 2, cbjq.com
@@ -892,6 +902,7 @@ routing = 1
 2, cctime.com
 2, cctv.cn
 2, cctv.com
+2, cctv.com.cn
 2, cctv4g.com
 2, cctvlib.cn
 2, cctvlib.com.cn
@@ -963,6 +974,7 @@ routing = 1
 2, changdunovel.com
 2, changyan.com
 2, changyou.com
+2, chanpay.com
 2, chaojituzi.net
 2, chaonei.com
 2, chaoxing.cc
@@ -1023,6 +1035,7 @@ routing = 1
 2, chinaexpressair.com
 2, chinafix.com
 2, chinafph.com
+2, chinahpsy.com
 2, chinahr.com
 2, chinahtz.com
 2, chinakaoyan.com
@@ -1137,12 +1150,14 @@ routing = 1
 2, cloudfront-cn.net
 2, cloudfront-test.cn
 2, cloudfront.cn
+2, cloudpnr.com
 2, cloudxns.com
 2, cls.cn
 2, cma.cn
 2, cmbc.com.cn
 2, cmcm.com
 2, cmcmcdn.com
+2, cmgadx.com
 2, cn.pool.ntp.org
 2, cnanzhi.com
 2, cnb.cool
@@ -1209,6 +1224,8 @@ routing = 1
 2, conac.cn
 2, cone-x.com
 2, contentchina.com
+2, coocaa.com
+2, coocaatv.com
 2, cookicut.com
 2, coolab.top
 2, coolapk.com
@@ -1270,6 +1287,7 @@ routing = 1
 2, crsky.com
 2, cryuantafund.com
 2, cs.com.cn
+2, csair.cn
 2, csair.com
 2, csbew.com
 2, csco.com.cn
@@ -1405,6 +1423,7 @@ routing = 1
 2, datayi.cn
 2, daton.com.cn
 2, dayainfo.com
+2, dayi.org.cn
 2, dayin8.com
 2, dayoo.com
 2, daytx.cn
@@ -1449,6 +1468,8 @@ routing = 1
 2, deepinos.org
 2, deepseek.com
 2, deepseeksvc.com
+2, deli-tools.com
+2, delicloud.com
 2, dengguobi.com
 2, deppon.com
 2, deppon.com.cn
@@ -1463,6 +1484,7 @@ routing = 1
 2, dgphospital.com
 2, dgtle.com
 2, dgzq.com.cn
+2, dhrest.com
 2, dhsvc.cn
 2, dianchacha.com
 2, diandao.org
@@ -1624,6 +1646,7 @@ routing = 1
 2, dxmstatic.com
 2, dxmyqh.com
 2, dxpmedia.com
+2, dxsbb.com
 2, dxy.cn
 2, dxy.com
 2, dxycdn.com
@@ -1679,6 +1702,8 @@ routing = 1
 2, eduu.com
 2, eduuu.com
 2, eduyun.cn
+2, eebbk.com
+2, eebbk.net
 2, eefcdn.com
 2, eefocus.com
 2, eeo.com.cn
@@ -1720,6 +1745,7 @@ routing = 1
 2, et0731.com
 2, ets100.com
 2, everbright.com
+2, everisker.com
 2, evolife.cn
 2, ewdcloud.com
 2, eword.cn
@@ -2147,6 +2173,7 @@ routing = 1
 2, haidubooks.com
 2, haier.com
 2, haier.net
+2, haiercash.com
 2, haiersmarthomes.com
 2, hailuoai.com
 2, hainanairlines.com
@@ -2161,6 +2188,7 @@ routing = 1
 2, hanqiuming888.com
 2, hanyi.com
 2, hanyi.com.cn
+2, hanyuguoxue.com
 2, hao123.com
 2, hao123img.com
 2, hao222.com
@@ -2332,8 +2360,10 @@ routing = 1
 2, huajiao.com
 2, huajingsec.com
 2, huajinsc.cn
+2, hualingdq.com.cn
 2, hualv.com
 2, huangyuhui.net
+2, huanle.com
 2, huanleguang.com
 2, huanqiu.com
 2, huanqiucdn.cn
@@ -2346,6 +2376,7 @@ routing = 1
 2, huazhucorp.com
 2, hubeidaily.net
 2, hugecore.net
+2, huifu.com
 2, huijiaoyun.com
 2, huijistatic.com
 2, huijiwiki.com
@@ -2727,6 +2758,7 @@ routing = 1
 2, jsfund.cn
 2, jsj.top
 2, jslife.net
+2, jslink.com
 2, jsrdgg.com
 2, jsterp.cn
 2, jstv.com
@@ -2872,6 +2904,7 @@ routing = 1
 2, klingai.com
 2, klpbbs.com
 2, kmeila.com
+2, kmf.com
 2, knet.cn
 2, knewsmart.com
 2, knownsec.com
@@ -2902,6 +2935,7 @@ routing = 1
 2, ksyuncdn.com
 2, ksyungslb.com
 2, ktv.com
+2, ku25.com
 2, ku6.com
 2, ku6cdn.com
 2, ku6img.com
@@ -3013,6 +3047,7 @@ routing = 1
 2, ld246.com
 2, ldmnq.com
 2, le.com
+2, leader.com.cn
 2, leangoo.com
 2, leanote.com
 2, learnywhere.cn
@@ -3070,6 +3105,7 @@ routing = 1
 2, letvcdn.com
 2, letvimg.com
 2, leyuansu.com
+2, lezi.com
 2, lg3000.top
 2, lgstatic.com
 2, lhzq.com
@@ -3116,6 +3152,7 @@ routing = 1
 2, listenai.com
 2, litessl.cn
 2, litessl.com
+2, littleswan.com
 2, liulanqi.net
 2, liulishuo.com
 2, liunn.com
@@ -3147,6 +3184,7 @@ routing = 1
 2, lorhf.com
 2, lotpc.com
 2, loupan.com
+2, lovengame.com
 2, lovestu.com
 2, loveutips.com
 2, lppz.com
@@ -3182,6 +3220,7 @@ routing = 1
 2, lxway.com
 2, lxzjjt.cn
 2, lxzjjt.com
+2, lxzwedu.com
 2, ly.com
 2, lyihub.com
 2, lynkco-test.com
@@ -3278,6 +3317,8 @@ routing = 1
 2, meipian.cn
 2, meipian.me
 2, meiqia.com
+2, meiqiacloud.com
+2, meiqiausercontent.com
 2, meishichina.com
 2, meishitx.com
 2, meitu.com
@@ -3288,6 +3329,7 @@ routing = 1
 2, meituxiuxiu.com
 2, meiwulist.com
 2, meiyan.com
+2, meizgd.com
 2, meizu.cn
 2, meizu.com
 2, meloong.com
@@ -3414,6 +3456,8 @@ routing = 1
 2, mting.info
 2, mtyun.com
 2, mucang.cn
+2, mucfc.com
+2, muchong.com
 2, mugeda.com
 2, mukewang.com
 2, mumayi.com
@@ -3430,6 +3474,7 @@ routing = 1
 2, my4399.com
 2, my7v.com
 2, mybank.cn
+2, mydigit.cn
 2, mydown.com
 2, mydrivers.com
 2, mygolbs.com
@@ -3465,6 +3510,7 @@ routing = 1
 2, natfrp.com
 2, nattest-china.com
 2, nbd.com.cn
+2, nbdeli.cn
 2, nbdeli.com
 2, ncss.cn
 2, ncss.org.cn
@@ -3587,6 +3633,7 @@ routing = 1
 2, ofweek.com
 2, oi-wiki.com
 2, oicq88.com
+2, okii.com
 2, okjike.com
 2, okjk.co
 2, okooo.com
@@ -3650,6 +3697,7 @@ routing = 1
 2, paidui.com
 2, paipaibang.com
 2, pan.quark.cn
+2, pantum.cn
 2, paopaoche.net
 2, papegames.cn
 2, papegames.com
@@ -3803,6 +3851,8 @@ routing = 1
 2, qichamao.com
 2, qie.tv
 2, qifeiye.com
+2, qifu.com
+2, qifu.tech
 2, qihoo.com
 2, qihoo.net
 2, qihuapi.cn
@@ -3920,6 +3970,7 @@ routing = 1
 2, resset.com
 2, right.com.cn
 2, rmbgame.net
+2, robam.com
 2, robomaster.com
 2, roboneo.com
 2, roborock.com
@@ -3930,6 +3981,7 @@ routing = 1
 2, rongdeji.cn
 2, rongechain.com
 2, ronghub.com
+2, ronshen.com.cn
 2, roomeet.cn
 2, route53.cn
 2, routewize.com
@@ -3953,6 +4005,7 @@ routing = 1
 2, runoob.com
 2, ruseer.com
 2, ruubypay.com
+2, ruyi.cn
 2, rwkv.cn
 2, rwkv.com
 2, rzrc114.com
@@ -3968,6 +4021,7 @@ routing = 1
 2, saicmobility.com
 2, sandai.net
 2, sangfor.com.cn
+2, sanguosha.cn
 2, sanguosha.com
 2, sankuai.com
 2, sanweihou.com
@@ -4018,6 +4072,7 @@ routing = 1
 2, seewo.com
 2, segmentfault.com
 2, segwayrobotics.com
+2, sekorm.com
 2, senachina.com
 2, sencdn.com
 2, seniverse.com
@@ -4067,6 +4122,7 @@ routing = 1
 2, shelter-china.com
 2, shelterdome.net
 2, shengdaosoft.com
+2, shengfm.cn
 2, shengpay.com
 2, shengqugames.com
 2, shengwang.cn
@@ -4082,6 +4138,7 @@ routing = 1
 2, shidianbaike.com
 2, shifen.com
 2, shihuo.cn
+2, shihuocdn.cn
 2, shijiexia.com
 2, shimo.im
 2, shimonote.com
@@ -4093,6 +4150,7 @@ routing = 1
 2, shmetro.com
 2, shobserver.cn
 2, shobserver.com
+2, shoprobam.com
 2, shopss.com
 2, shouji
 2, shoujihuifu.com
@@ -4142,7 +4200,9 @@ routing = 1
 2, skycn.com
 2, skypixel.com
 2, skyworth.com
+2, skyworthbox.com
 2, skyworthdigital.com
+2, skyworthiot.com
 2, skywt.cn
 2, sl916.com
 2, sleeplesshorizon.cn
@@ -4190,6 +4250,7 @@ routing = 1
 2, southchip.com
 2, southcn.com
 2, southmoney.com
+2, sparke.cn
 2, sparkletour.com
 2, spdb.com.cn
 2, speedws.info
@@ -4242,6 +4303,7 @@ routing = 1
 2, stosolution.com
 2, study.163.com
 2, study360.com.cn
+2, stzy.com
 2, sui.com
 2, sukasuka.cn
 2, sumkoo.cn
@@ -4537,6 +4599,7 @@ routing = 1
 2, ubssdic.com
 2, ubuntukylin.com
 2, ucbug.com
+2, uce.cn
 2, ucg.cn
 2, ucgslb.cn
 2, ucgslb.com
@@ -4593,7 +4656,9 @@ routing = 1
 2, umetrip.com
 2, umetrip.com.cn
 2, umetrip.net.cn
+2, umfintech.com
 2, umiwi.com
+2, umpay.com
 2, unaming.cn
 2, unaming.info
 2, unaming.net
@@ -4666,10 +4731,12 @@ routing = 1
 2, vhengdata.com
 2, viayoo.com
 2, vic18.com
+2, vidda.tv
 2, videocc.net
 2, videojj.com
 2, vijos.org
 2, vip.com
+2, vipbaihe.com
 2, vipbcw.com
 2, vipexam.org
 2, vipstatic.com
@@ -4695,6 +4762,7 @@ routing = 1
 2, wallstcn.com
 2, wallstreetcn.com
 2, wamawama.com
+2, wan.com
 2, wanfangdata.com.cn
 2, wangniuwms.com
 2, wangsu.com
@@ -4736,6 +4804,7 @@ routing = 1
 2, weidian.com
 2, weilaicaijing.com
 2, weilaiyunxiao.com
+2, weiling.cn
 2, weimob.com
 2, weimobdc.com
 2, weiphone.net
@@ -4747,6 +4816,7 @@ routing = 1
 2, wenjuan.com
 2, wenkeju.com
 2, wenkub.com
+2, wenming.cn
 2, wenmingban.com
 2, wenpai.org
 2, wenshushu.cn
@@ -4893,6 +4963,7 @@ routing = 1
 2, xdtool.com
 2, xdwan.com
 2, xedge.cc
+2, xeknow.com
 2, xesimg.com
 2, xf-fund.com
 2, xfdown.com
@@ -4916,6 +4987,7 @@ routing = 1
 2, xiaochuanyun.com
 2, xiaodutv.com
 2, xiaoe-tech.com
+2, xiaoeknow.com
 2, xiaogouh5.com
 2, xiaoheihe.cn
 2, xiaohuanxiong.com
@@ -4930,6 +5002,7 @@ routing = 1
 2, xiaomengai.com
 2, xiaomimimo.com
 2, xiaomingtaiji.com
+2, xiaopaitech.com
 2, xiaopeng.com
 2, xiaoting.com
 2, xiaoxiongxitong.com
@@ -4982,6 +5055,7 @@ routing = 1
 2, xkw.com
 2, xlcx.cn
 2, xmcdn.com
+2, xmcimg.com
 2, xmhouse.com
 2, xmoj.tech
 2, xn--fiq53l6wcx3kp9bc7joo6apn8a.cn
@@ -5128,6 +5202,7 @@ routing = 1
 2, ynjtyiptv.cn
 2, ynsj001.com
 2, yocajr.com
+2, yokagames.com
 2, yokaverse.com
 2, yoma.cn
 2, yonyou.com
@@ -5137,6 +5212,7 @@ routing = 1
 2, youba.com
 2, youbianku.com
 2, youboy.com
+2, youcash.com
 2, youhua.com
 2, youjiao.com
 2, youke.co
@@ -5168,6 +5244,7 @@ routing = 1
 2, ysepay.com
 2, ysjf.com
 2, yslyhr.com
+2, yspapp.cn
 2, yst.com.cn
 2, ystbds.com
 2, ysten.com
@@ -5422,11 +5499,13 @@ routing = 1
 2, zsyyb.cn
 2, zszq.com
 2, zt-express.com
+2, zt-g.com
 2, zte.com.cn
 2, ztedevices.com
 2, ztemall.com
 2, ztems.com
 2, ztfsec.com
+2, ztgame.com
 2, zto.cn
 2, zto.com
 2, zto.net

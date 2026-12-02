@@ -5,11 +5,11 @@
 | Name | Rules | Skipped | Description | File |
 | --- | ---: | ---: | --- | --- |
 | Reject | 6723 | 1 | 广告、恶意站点和跟踪拦截基础集合 | [common/Reject.arrs](./Reject.arrs) |
-| Ads_AWAvenue | 978 | 0 | 秋风广告规则 AWAvenue | [common/Ads_AWAvenue.arrs](./Ads_AWAvenue.arrs) |
+| Ads_AWAvenue | 977 | 0 | 秋风广告规则 AWAvenue | [common/Ads_AWAvenue.arrs](./Ads_AWAvenue.arrs) |
 | PCDN | 38 | 7 | PCDN 拦截 | [common/PCDN.arrs](./PCDN.arrs) |
 | AI | 64 | 1 | 常见 AI 服务 | [common/AI.arrs](./AI.arrs) |
-| Proxy | 1366 | 2 | 常用代理域名集合 | [common/Proxy.arrs](./Proxy.arrs) |
-| ProxyGFW | 7954 | 1 | GFW 代理集合 | [common/ProxyGFW.arrs](./ProxyGFW.arrs) |
+| Proxy | 1367 | 2 | 常用代理域名集合 | [common/Proxy.arrs](./Proxy.arrs) |
+| ProxyGFW | 7955 | 1 | GFW 代理集合 | [common/ProxyGFW.arrs](./ProxyGFW.arrs) |
 | GFW | 4484 | 0 | GFW 域名列表 | [common/GFW.arrs](./GFW.arrs) |
 | Direct | 34 | 0 | 常用直连补充 | [common/Direct.arrs](./Direct.arrs) |
 | AppleCN | 10 | 0 | 苹果中国和苹果 CDN 直连 | [common/AppleCN.arrs](./AppleCN.arrs) |
@@ -45,11 +45,11 @@
 | Claude | 38 | 1 | Anthropic / Claude / Claude Code | [common/Claude.arrs](./Claude.arrs) |
 | Gemini | 51 | 0 | Google AI / Gemini / AI Studio / NotebookLM | [common/Gemini.arrs](./Gemini.arrs) |
 | Grok | 5 | 0 | xAI / Grok | [common/Grok.arrs](./Grok.arrs) |
-| Muse | 12 | 0 | Meta Muse / Meta AI | [common/Muse.arrs](./Muse.arrs) |
+| Muse | 7 | 0 | Meta Muse / Meta AI | [common/Muse.arrs](./Muse.arrs) |
 | Perplexity | 5 | 0 | Perplexity AI | [common/Perplexity.arrs](./Perplexity.arrs) |
 | Copilot | 37 | 2 | GitHub / Microsoft Copilot | [common/Copilot.arrs](./Copilot.arrs) |
 | Cursor | 6 | 0 | Cursor AI editor | [common/Cursor.arrs](./Cursor.arrs) |
 | Emby | 51 | 1 | Emby | [common/Emby.arrs](./Emby.arrs) |
 | CN_Accelerated | 60275 | 0 | 中国大陆 DNS 加速域名补充 | [common/CN_Accelerated.arrs](./CN_Accelerated.arrs) |
 | GeoIP_CN | 9939 | 0 | GeoIP 中国大陆 IP CIDR | [common/GeoIP_CN.arrs](./GeoIP_CN.arrs) |
-| Geosite_CN | 5461 | 3 | Geosite 中国大陆域名规则 | [common/Geosite_CN.arrs](./Geosite_CN.arrs) |
+| Geosite_CN | 5540 | 3 | Geosite 中国大陆域名规则 | [common/Geosite_CN.arrs](./Geosite_CN.arrs) |

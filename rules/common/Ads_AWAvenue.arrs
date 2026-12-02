@@ -1,7 +1,7 @@
 # NAME: Ads_AWAvenue
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 秋风广告规则 AWAvenue
-# RULES: 978
+# RULES: 977
 # SKIPPED: 0
 # SOURCES:
 # - https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Surge.list
@@ -666,7 +666,6 @@ routing = 2
 2, p2pupgrade.gamedl.qq.com
 2, p3-be-pack-sign.pglstatp-toutiao.com
 2, p3-lm.adkwai.com
-2, p3-tt.byteimg.com
 2, p4-be-pack-sign.pglstatp-toutiao.com
 2, p5-be-pack-sign.pglstatp-toutiao.com
 2, p6-be-pack-sign.pglstatp-toutiao.com

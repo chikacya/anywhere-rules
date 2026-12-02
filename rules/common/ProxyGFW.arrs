@@ -1,7 +1,7 @@
 # NAME: ProxyGFW
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: GFW 代理集合
-# RULES: 7954
+# RULES: 7955
 # SKIPPED: 1
 # SKIPPED-TYPES: USER-AGENT=1
 # SOURCES:
@@ -7888,6 +7888,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, ovpnleaktest.com
 2, privacytest.info
 2, propertyguru.com
+2, singaporeair.com
 2, surfsharkdns.com
 2, surveymonkey.com
 2, tokto-motion.net

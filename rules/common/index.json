@@ -1,6 +1,6 @@
 {
   "total_files": 49,
-  "total_rules": 154853,
+  "total_rules": 154928,
   "total_skipped": 76,
   "files": [
     {
@@ -24,7 +24,7 @@
       "name": "Ads_AWAvenue",
       "description": "秋风广告规则 AWAvenue",
       "output_path": "common/Ads_AWAvenue.arrs",
-      "rule_count": 978,
+      "rule_count": 977,
       "skipped_count": 0,
       "unsupported_types": {},
       "sources": [
@@ -64,7 +64,7 @@
       "name": "Proxy",
       "description": "常用代理域名集合",
       "output_path": "common/Proxy.arrs",
-      "rule_count": 1366,
+      "rule_count": 1367,
       "skipped_count": 2,
       "unsupported_types": {
         "USER-AGENT": 2
@@ -78,7 +78,7 @@
       "name": "ProxyGFW",
       "description": "GFW 代理集合",
       "output_path": "common/ProxyGFW.arrs",
-      "rule_count": 7954,
+      "rule_count": 7955,
       "skipped_count": 1,
       "unsupported_types": {
         "USER-AGENT": 1
@@ -511,7 +511,7 @@
       "name": "Muse",
       "description": "Meta Muse / Meta AI",
       "output_path": "common/Muse.arrs",
-      "rule_count": 12,
+      "rule_count": 7,
       "skipped_count": 0,
       "unsupported_types": {},
       "sources": [
@@ -596,7 +596,7 @@
       "name": "Geosite_CN",
       "description": "Geosite 中国大陆域名规则",
       "output_path": "common/Geosite_CN.arrs",
-      "rule_count": 5461,
+      "rule_count": 5540,
       "skipped_count": 3,
       "unsupported_types": {
         "Regex": 3
