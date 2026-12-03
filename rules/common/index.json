@@ -1,6 +1,6 @@
 {
   "total_files": 49,
-  "total_rules": 154928,
+  "total_rules": 150575,
   "total_skipped": 76,
   "files": [
     {
@@ -365,7 +365,7 @@
       "name": "ChinaDomain",
       "description": "中国大陆常见域名直连",
       "output_path": "common/ChinaDomain.arrs",
-      "rule_count": 872,
+      "rule_count": 875,
       "skipped_count": 4,
       "unsupported_types": {
         "DOMAIN-WILDCARD": 1,
@@ -585,7 +585,7 @@
       "name": "GeoIP_CN",
       "description": "GeoIP 中国大陆 IP CIDR",
       "output_path": "common/GeoIP_CN.arrs",
-      "rule_count": 9939,
+      "rule_count": 5572,
       "skipped_count": 0,
       "unsupported_types": {},
       "sources": [
@@ -596,7 +596,7 @@
       "name": "Geosite_CN",
       "description": "Geosite 中国大陆域名规则",
       "output_path": "common/Geosite_CN.arrs",
-      "rule_count": 5540,
+      "rule_count": 5551,
       "skipped_count": 3,
       "unsupported_types": {
         "Regex": 3

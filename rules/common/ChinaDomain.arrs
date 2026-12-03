@@ -1,7 +1,7 @@
 # NAME: ChinaDomain
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国大陆常见域名直连
-# RULES: 872
+# RULES: 875
 # SKIPPED: 4
 # SKIPPED-TYPES: DOMAIN-WILDCARD=1, USER-AGENT=3
 # SOURCES:
@@ -377,6 +377,7 @@ routing = 1
 2, fliggy.com
 2, futunn.com
 2, gdtimg.com
+2, goproxy.cn
 2, guancha.cn
 2, hao123.com
 2, haosou.com
@@ -788,6 +789,7 @@ routing = 1
 2, qyerstatic.com
 2, rednotecdn.com
 2, res.viayoo.com
+2, shangri-la.com
 2, steamchina.com
 2, tianyancha.com
 2, toutiaoimg.com
@@ -881,4 +883,5 @@ routing = 1
 2, media.cdn.queniuqe.com
 2, cdnstatic.tencentcs.com
 2, kingsoft-office-service.com
+2, challenges.cloudflare-cn.com
 2, dl.delivery.mp.microsoft.com

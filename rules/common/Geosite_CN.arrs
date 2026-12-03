@@ -2,8 +2,8 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: Geosite 中国大陆域名规则
 # GEOSITE-CODE: GEOLOCATION-CN
-# RULES: 5540
-# SOURCE-RULES: 5543
+# RULES: 5551
+# SOURCE-RULES: 5554
 # SKIPPED: 3
 # SKIPPED-TYPES: Regex=3
 # SOURCES:
@@ -792,6 +792,7 @@ routing = 1
 2, bjd.com.cn
 2, bjinfobank.com
 2, bjnews.com.cn
+2, bjsubway.com
 2, bjyouth.net
 2, bkchina.cn
 2, bkeconomy.com
@@ -1338,6 +1339,7 @@ routing = 1
 2, ctrender.com
 2, ctsbw.com
 2, ctsec.com
+2, cttic.cn
 2, ctvpost.com
 2, ctwcdn.cn
 2, ctxcdn.cn
@@ -1990,6 +1992,7 @@ routing = 1
 2, gdctyiptv.cn
 2, gdjdxy.com
 2, gdliontech.com
+2, gdpass.com
 2, gdrc.com
 2, geekbang.org
 2, geekpark.net
@@ -2157,6 +2160,10 @@ routing = 1
 2, gzctyiptv.cn
 2, gzjkoa.com
 2, gzlzfm.com
+2, gzmtr.cc
+2, gzmtr.cn
+2, gzmtr.com
+2, gzmtrticket.com
 2, gztv.com
 2, gzurl.cn
 2, gzwanju.com
@@ -3139,6 +3146,7 @@ routing = 1
 2, lingkou.cn
 2, lingkou.com
 2, lingkou.xyz
+2, lingnanpass.com
 2, lingxigames.com
 2, lingxing.com
 2, linka2a.net
@@ -4130,6 +4138,7 @@ routing = 1
 2, shengyizhuanjia.com
 2, shenmayouxi.com
 2, shenzhenair.com
+2, shenzhenmc.com
 2, shenzhentong.com
 2, sheui.com
 2, shfft.com
@@ -4354,6 +4363,7 @@ routing = 1
 2, szhk.com
 2, szjlc.cn
 2, szlcsc.com
+2, szmc.net
 2, sznews.com
 2, szpgm.com
 2, szse.cn
@@ -5237,6 +5247,7 @@ routing = 1
 2, youzhiyouxing.com
 2, youzu.com
 2, yoyojie.com
+2, yoyoticket.com
 2, yoyou.com
 2, ypppt.com
 2, yrz.name
