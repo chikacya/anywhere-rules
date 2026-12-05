@@ -8,7 +8,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAIAAABoJHXvAAAAAXNSR0IArs4c6QAAAAl
 # 上游: fmz200/wool_scripts。
 
 name = 小红书去广告去水印合并版
-hostname = edith.xiaohongshu.com, www.xiaohongshu.com, ci.xiaohongshu.com, rec.xiaohongshu.com, so.xiaohongshu.com, edith.rnote.com, www.rnote.com, ci.rnote.com, so.rnote.com, rec.rnote.com
+hostname = edith.xiaohongshu.com, www.xiaohongshu.com, ci.xiaohongshu.com, rec.xiaohongshu.com, so.xiaohongshu.com, edith.rnote.com, www.rnote.com, ci.rnote.com, so.rnote.com, rec.rnote.com, mall.xiaohongshu.com
 
 0, 0, ^https://edith\.(xiaohongshu|rnote)\.com/api/sns/v1/surprisebox/(?:get_style|open|submit_action), 2, {}
 0, 0, ^https?://www\.(xiaohongshu|rnote)\.com/api/marketing/box/trigger\?, 2, {}

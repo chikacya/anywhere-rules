@@ -538,12 +538,12 @@
       "primary": "mitm/XiaohongshuBlockAD.amrs",
       "name": "小红书去广告与去水印",
       "description": "来源：@fmz200 · @chikacya ｜ 净化小红书广告与推广，移除图片及视频水印。 ｜ 修正广告清理范围，保留正常笔记、Live 动图及视频内容。",
-      "sha256": "f277a8f854b93fe40c62f13936f7f1383be75394a297322eff2b87c201a8bb79",
+      "sha256": "d6e54835fffb346c442dea13b9692ba71cb62b3f453ab8a033dd28d87cf64240",
       "sources": [
         "mitm/XiaohongshuBlockAD.amrs",
         "mitm/XiaohongshuReject.arrs"
       ],
-      "encodedBytes": 41183
+      "encodedBytes": 41206
     },
     "xiaoyuzhou": {
       "path": "modules/XiaoYuZhouBlockAD.amod",
@@ -678,6 +678,106 @@
         "mitm/XianyuSplash.amrs"
       ],
       "encodedBytes": 8529
+    },
+    "123pan": {
+      "path": "modules/123PanBlockAD.amod",
+      "primary": "mitm/123PanBlockAD.amrs",
+      "name": "123 云盘去广告",
+      "description": "来源：@chikacya ｜ 清理 123 云盘开屏和应用内横幅相关请求。",
+      "sha256": "381cfc6a3070c41a0a5ffb600ac887285b4dd28fcd1d57df607a9728814f20d2",
+      "sources": [
+        "mitm/123PanBlockAD.amrs"
+      ],
+      "encodedBytes": 9497
+    },
+    "ai-huishou": {
+      "path": "modules/AiHuiShouBlockAD.amod",
+      "primary": "mitm/AiHuiShouBlockAD.amrs",
+      "name": "爱回收去广告",
+      "description": "来源：@fmz200 ｜ 清理爱回收首页广告请求。",
+      "sha256": "fb5f12d77cb86345ade1644e7c2265d1d3a06ba460a975a1cf02a549d8751b66",
+      "sources": [
+        "mitm/AiHuiShouBlockAD.amrs"
+      ],
+      "encodedBytes": 30595
+    },
+    "fenbi": {
+      "path": "modules/FenBiBlockAD.amod",
+      "primary": "mitm/FenBiBlockAD.amrs",
+      "name": "粉笔去广告",
+      "description": "来源：@chikacya ｜ 清理粉笔开屏、弹窗、滚动横幅及部分推广入口，可移除指定底栏皮肤。",
+      "sha256": "9a90b476a0ca0ec7db6ff15ef09e188c11353267bac56cc492097ebbd899e33e",
+      "sources": [
+        "mitm/FenBiBlockAD.amrs"
+      ],
+      "encodedBytes": 10856
+    },
+    "httpdns-guard": {
+      "path": "modules/HTTPDNSBlock.amod",
+      "primary": "mitm/HTTPDNSBlock.amrs",
+      "name": "HTTP DNS Block",
+      "description": "来源：@VirgilClyne ｜ 拦截上游列出的 HTTPDNS 域名、固定 IP 及可按 URL 匹配的查询。",
+      "sha256": "fc85cca0f1d1afdaebbc935b76e9a60d3ce93e890c33daf4b8b348301077d81a",
+      "sources": [
+        "mitm/HTTPDNSBlock.amrs",
+        "mitm/HTTPDNSBlockReject.arrs"
+      ],
+      "encodedBytes": 25905
+    },
+    "kdocs": {
+      "path": "modules/KDocsBlockAD.amod",
+      "primary": "mitm/KDocsBlockAD.amrs",
+      "name": "金山文档去广告",
+      "description": "来源：@chikacya ｜ 清理金山文档的文档推广卡片及移动端轮播推广。",
+      "sha256": "ecf71f7377890a900bc26fe6c7ccd9e8e0984d25d27c1bdd9d1802522ce6ff1a",
+      "sources": [
+        "mitm/KDocsBlockAD.amrs"
+      ],
+      "encodedBytes": 9827
+    },
+    "miyoushe": {
+      "path": "modules/MiYouSheBlockAD.amod",
+      "primary": "mitm/MiYouSheBlockAD.amrs",
+      "name": "米游社去广告",
+      "description": "来源：@chikacya ｜ 清理米游社开屏和主 API 的搜索推广，调整青少年模式提示配置。",
+      "sha256": "0532ad6fbe90a237ea9d88c9293a6e5182d69b23b15ea333223851eb584b8f5f",
+      "sources": [
+        "mitm/MiYouSheBlockAD.amrs"
+      ],
+      "encodedBytes": 21619
+    },
+    "qweather": {
+      "path": "modules/QWeatherBlockAD.amod",
+      "primary": "mitm/QWeatherBlockAD.amrs",
+      "name": "和风天气去广告",
+      "description": "来源：@fmz200 ｜ 清理和风天气广告列表。",
+      "sha256": "c6ca4488b54aa8f4d3fe8b5c71acf16b189bfe1a5620147f8c0b6adaebb012a5",
+      "sources": [
+        "mitm/QWeatherBlockAD.amrs"
+      ],
+      "encodedBytes": 15885
+    },
+    "tencent-docs": {
+      "path": "modules/TencentDocsBlockAD.amod",
+      "primary": "mitm/TencentDocsBlockAD.amrs",
+      "name": "腾讯文档去广告",
+      "description": "来源：@chikacya ｜ 清理腾讯文档的移动端推广内容。",
+      "sha256": "6b7323e2a05955410f30146c5fb1870fc29ca5f51ca6fd739a52d1117d6e5b3d",
+      "sources": [
+        "mitm/TencentDocsBlockAD.amrs"
+      ],
+      "encodedBytes": 15222
+    },
+    "xiaoheihe": {
+      "path": "modules/XiaoHeiHeBlockAD.amod",
+      "primary": "mitm/XiaoHeiHeBlockAD.amrs",
+      "name": "小黑盒去广告",
+      "description": "来源：@chikacya ｜ 清理小黑盒广告接口和资讯流里的推广卡片。",
+      "sha256": "26c4bc55b78d2003d72b32b464d3e84224beab99bbe90813e408c55f4e744da8",
+      "sources": [
+        "mitm/XiaoHeiHeBlockAD.amrs"
+      ],
+      "encodedBytes": 13559
     }
   }
 }
