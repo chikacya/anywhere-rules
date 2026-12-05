@@ -1,6 +1,6 @@
 {
   "total_files": 49,
-  "total_rules": 150575,
+  "total_rules": 146278,
   "total_skipped": 76,
   "files": [
     {
@@ -35,7 +35,7 @@
       "name": "PCDN",
       "description": "PCDN 拦截",
       "output_path": "common/PCDN.arrs",
-      "rule_count": 38,
+      "rule_count": 44,
       "skipped_count": 7,
       "unsupported_types": {
         "DOMAIN-WILDCARD": 7
@@ -92,7 +92,7 @@
       "name": "GFW",
       "description": "GFW 域名列表",
       "output_path": "common/GFW.arrs",
-      "rule_count": 4484,
+      "rule_count": 4487,
       "skipped_count": 0,
       "unsupported_types": {},
       "sources": [
@@ -390,7 +390,7 @@
       "name": "ChinaIP",
       "description": "中国大陆 IP CIDR",
       "output_path": "common/ChinaIP.arrs",
-      "rule_count": 9735,
+      "rule_count": 5402,
       "skipped_count": 0,
       "unsupported_types": {},
       "sources": [
@@ -458,7 +458,7 @@
       "name": "ChatGPT",
       "description": "OpenAI / ChatGPT / Codex",
       "output_path": "common/ChatGPT.arrs",
-      "rule_count": 50,
+      "rule_count": 54,
       "skipped_count": 2,
       "unsupported_types": {
         "IP-ASN": 1,
@@ -596,7 +596,7 @@
       "name": "Geosite_CN",
       "description": "Geosite 中国大陆域名规则",
       "output_path": "common/Geosite_CN.arrs",
-      "rule_count": 5551,
+      "rule_count": 5574,
       "skipped_count": 3,
       "unsupported_types": {
         "Regex": 3

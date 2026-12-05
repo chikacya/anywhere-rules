@@ -1,7 +1,7 @@
 # NAME: GFW
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: GFW 域名列表
-# RULES: 4484
+# RULES: 4487
 # SKIPPED: 0
 # SOURCES:
 # - https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/gfw.txt
@@ -3095,6 +3095,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, pximg.net
 2, python.com.tw
 2, qbittorrent.org
+2, qgcmz.com
 2, qgirl.com.tw
 2, qi-gong.me
 2, qianbai.tw
@@ -4102,6 +4103,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, w-pool.com
 2, w3s.link
 2, waffle1999.com
+2, waifulabs.com
 2, wainao.me
 2, walletconnect.com
 2, walletconnect.org
@@ -4338,6 +4340,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, xn--noss43i.com
 2, xn--oiq.cc
 2, xn--p8j9a0d9c9a.xn--q9jyb4c
+2, xn--tiq30f9x7a5ym3tz.com
 2, xn--u2u927b.com
 2, xn--vuqv2cf7wzyig79c.com
 2, xnpool.com

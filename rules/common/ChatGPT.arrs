@@ -1,7 +1,7 @@
 # NAME: ChatGPT
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: OpenAI / ChatGPT / Codex
-# RULES: 50
+# RULES: 54
 # SKIPPED: 2
 # SKIPPED-TYPES: DOMAIN-REGEX=1, IP-ASN=1
 # SOURCES:
@@ -49,9 +49,13 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, crixet.com
 2, oaistatsig.com
 2, openai.org
+2, openaimerge.com
+2, searchgpt.com
 2, sora.com
 2, openai.com.cdn.cloudflare.net
 2, openaiassets.blob.core.windows.net
+2, o207216.ingest.sentry.io
+2, o207216.ingest.us.sentry.io
 2, o33249.ingest.sentry.io
 2, o33249.ingest.us.sentry.io
 2, openai.qualtrics.com

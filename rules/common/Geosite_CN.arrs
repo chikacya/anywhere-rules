@@ -2,8 +2,8 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: Geosite 中国大陆域名规则
 # GEOSITE-CODE: GEOLOCATION-CN
-# RULES: 5551
-# SOURCE-RULES: 5554
+# RULES: 5574
+# SOURCE-RULES: 5577
 # SKIPPED: 3
 # SKIPPED-TYPES: Regex=3
 # SOURCES:
@@ -400,6 +400,7 @@ routing = 1
 2, 95598pay.com
 2, 95ykf.com
 2, 962.net
+2, 96225.com
 2, 9718.com
 2, 97ting.com
 2, 99166.com
@@ -1382,6 +1383,8 @@ routing = 1
 2, cy.com
 2, cyagen.com
 2, cybtc.com
+2, cyctapp.cn
+2, cyctapp.com
 2, cydiabc.top
 2, cyol.com
 2, cyol.net
@@ -1551,6 +1554,7 @@ routing = 1
 2, dongchediapp.com
 2, dongdianqiu.com
 2, dongguantoday.com
+2, dongguantong.com.cn
 2, dongjiao.cc
 2, dongjiaoapp.com
 2, dongqiudi.com
@@ -1850,6 +1854,7 @@ routing = 1
 2, flyme.com
 2, flymeauto.com
 2, fm365.com
+2, fmetro.net
 2, fn-mart.com
 2, fnjiasu.com
 2, fnnas.com
@@ -1960,6 +1965,7 @@ routing = 1
 2, fxxz.com
 2, fzaqjy.com
 2, fzfinancing.com
+2, fzmtr.com
 2, fzwqq.com
 2, gaishitongshu.com
 2, galaxyasset.com
@@ -2167,6 +2173,8 @@ routing = 1
 2, gztv.com
 2, gzurl.cn
 2, gzwanju.com
+2, gzyct.com
+2, gzyctyxgs.cn
 2, gzyowin.com
 2, h3c.com
 2, h5uc.com
@@ -2302,6 +2310,7 @@ routing = 1
 2, hktheone.com
 2, hlgdata.com
 2, hlzqgs.com
+2, hmhpay.com
 2, hn-cbec.com
 2, hnacargo.com
 2, hnair.com
@@ -2441,6 +2450,11 @@ routing = 1
 2, hytung.cn
 2, hzdtv.tv
 2, hzman.net
+2, hzmetro.cn
+2, hzmetro.com
+2, hzmetro.com.cn
+2, hzmetro.net
+2, i-amtr.com
 2, i2oo.cn
 2, i360mall.com
 2, i3839.com
@@ -3462,6 +3476,8 @@ routing = 1
 2, mtime.cn
 2, mtime.com
 2, mting.info
+2, mtr.bj.cn
+2, mtrsz.com.cn
 2, mtyun.com
 2, mucang.cn
 2, mucfc.com
@@ -4113,6 +4129,7 @@ routing = 1
 2, shanbay.com
 2, shang360.com
 2, shangc.net
+2, shanghaipass.com.cn
 2, shanghairc.com
 2, shanghongbei.com
 2, shangshi360.com
@@ -4363,6 +4380,7 @@ routing = 1
 2, szhk.com
 2, szjlc.cn
 2, szlcsc.com
+2, szlhtram.com
 2, szmc.net
 2, sznews.com
 2, szpgm.com
@@ -5025,7 +5043,6 @@ routing = 1
 2, xiberia.net
 2, xiezuocat.com
 2, xiguacity.cn
-2, xihuan
 2, xilu.com
 2, ximalaya.com
 2, xinchacha.com
@@ -5066,8 +5083,13 @@ routing = 1
 2, xlcx.cn
 2, xmcdn.com
 2, xmcimg.com
+2, xmecard.com
+2, xmgdjt.com.cn
+2, xmgdjt.net
+2, xmgdjt.net.cn
 2, xmhouse.com
 2, xmoj.tech
+2, xn--ces58mzziik1c.com
 2, xn--fiq53l6wcx3kp9bc7joo6apn8a.cn
 2, xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s
 2, xn--fiq53l90et9fpncc7joo6apn8a.cn
@@ -5126,6 +5148,7 @@ routing = 1
 2, yaduo.com
 2, yahui.cc
 2, yamibo.com
+2, yangct.cn
 2, yangkeduo.com
 2, yangshipin.cn
 2, yangtse.com

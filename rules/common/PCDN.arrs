@@ -1,7 +1,7 @@
 # NAME: PCDN
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: PCDN 拦截
-# RULES: 38
+# RULES: 44
 # SKIPPED: 7
 # SKIPPED-TYPES: DOMAIN-WILDCARD=7
 # SOURCES:
@@ -22,6 +22,7 @@ routing = 2
 2, p2p.qq.com
 2, ppio.cloud
 2, szbdyd.com
+2, yirujs.com
 2, saxysec.com
 2, yfcloud.com
 2, kuiniuca.com
@@ -30,6 +31,7 @@ routing = 2
 2, cdnnodedns.cn
 2, p2ptun.qq.com
 2, tianwenca.com
+2, tp2p.kg.qq.com
 2, mountaintoys.cn
 2, nexusedgeio.com
 2, onethingpcs.com
@@ -38,7 +40,11 @@ routing = 2
 2, stun.douyucdn.cn
 2, mcdn.bilivideo.cn
 2, stun1.douyucdn.cn
+2, mcdn.bilivideo.com
 2, p2plog.douyucdn.cn
+2, stun.qqlive.qq.com
+2, p2pvod-ws.douyucdn.cn
+2, p2p.tracker.tv.sohu.com
 2, p2perrorlog.douyucdn.cn
 2, p2pupdate.gamedl.qq.com
 2, p2pupgrade.gamedl.qq.com
