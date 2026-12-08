@@ -225,12 +225,12 @@
       "primary": "mitm/iRingoWeatherKitArg.amrs",
       "name": "iRingo WeatherKit",
       "description": "来源：@VirgilClyne · @WordlessEcho · @001ProMax · @hhh2210 · @chikacya ｜ 调整 Apple 天气数据，补充预警、空气质量及短时降水。 可配置天气与预警数据源、空气质量算法及服务商令牌。 ｜ 按功能拆分处理，减少本地天气查询加载的无关代码。",
-      "sha256": "4948fbe8a32694f1ed225e171e56a12d00cf39fa366da98c973b0e4cf28b9958",
+      "sha256": "a926a51b7e70c5499008c161e86728cd47725a3e104ec8c3ed2d4f383f357fb1",
       "sources": [
         "mitm/iRingoWeatherKitArg.amrs",
         "mitm/iRingoWeatherKitReject.arrs"
       ],
-      "encodedBytes": 824555
+      "encodedBytes": 826509
     },
     "ithome": {
       "path": "modules/ITHomeBlockAD.amod",
