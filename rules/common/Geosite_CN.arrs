@@ -2,8 +2,8 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: Geosite 中国大陆域名规则
 # GEOSITE-CODE: GEOLOCATION-CN
-# RULES: 5574
-# SOURCE-RULES: 5577
+# RULES: 5572
+# SOURCE-RULES: 5575
 # SKIPPED: 3
 # SKIPPED-TYPES: Regex=3
 # SOURCES:
@@ -3966,8 +3966,6 @@ routing = 1
 2, qweather.com
 2, qweather.net
 2, qweatherapi.com
-2, qwen.ai
-2, qwenlm.ai
 2, qwps.cn
 2, qyer.com
 2, qyerstatic.com
