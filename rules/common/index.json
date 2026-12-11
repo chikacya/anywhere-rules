@@ -1,6 +1,6 @@
 {
   "total_files": 49,
-  "total_rules": 146298,
+  "total_rules": 146321,
   "total_skipped": 76,
   "files": [
     {
@@ -390,7 +390,7 @@
       "name": "ChinaIP",
       "description": "中国大陆 IP CIDR",
       "output_path": "common/ChinaIP.arrs",
-      "rule_count": 5402,
+      "rule_count": 5424,
       "skipped_count": 0,
       "unsupported_types": {},
       "sources": [
@@ -596,7 +596,7 @@
       "name": "Geosite_CN",
       "description": "Geosite 中国大陆域名规则",
       "output_path": "common/Geosite_CN.arrs",
-      "rule_count": 5572,
+      "rule_count": 5573,
       "skipped_count": 3,
       "unsupported_types": {
         "Regex": 3

@@ -2,8 +2,8 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: Geosite 中国大陆域名规则
 # GEOSITE-CODE: GEOLOCATION-CN
-# RULES: 5572
-# SOURCE-RULES: 5575
+# RULES: 5573
+# SOURCE-RULES: 5576
 # SKIPPED: 3
 # SKIPPED-TYPES: Regex=3
 # SOURCES:
@@ -3900,6 +3900,7 @@ routing = 1
 2, qingstor.com
 2, qingting.fm
 2, qingtingai.net
+2, qingtingfm.com
 2, qiniu.com
 2, qiniucdn.com
 2, qiniudn.com
