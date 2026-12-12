@@ -10,7 +10,7 @@
 | AI | 64 | 1 | 常见 AI 服务 | [common/AI.arrs](./AI.arrs) |
 | Proxy | 1367 | 2 | 常用代理域名集合 | [common/Proxy.arrs](./Proxy.arrs) |
 | ProxyGFW | 7955 | 1 | GFW 代理集合 | [common/ProxyGFW.arrs](./ProxyGFW.arrs) |
-| GFW | 4487 | 0 | GFW 域名列表 | [common/GFW.arrs](./GFW.arrs) |
+| GFW | 4489 | 0 | GFW 域名列表 | [common/GFW.arrs](./GFW.arrs) |
 | Direct | 34 | 0 | 常用直连补充 | [common/Direct.arrs](./Direct.arrs) |
 | AppleCN | 10 | 0 | 苹果中国和苹果 CDN 直连 | [common/AppleCN.arrs](./AppleCN.arrs) |
 | AppleProxy | 39 | 6 | 需要代理的苹果服务 | [common/AppleProxy.arrs](./AppleProxy.arrs) |
@@ -35,7 +35,7 @@
 | WeChat | 339 | 2 | WeChat | [common/WeChat.arrs](./WeChat.arrs) |
 | ChinaDomain | 875 | 4 | 中国大陆常见域名直连 | [common/ChinaDomain.arrs](./ChinaDomain.arrs) |
 | CN_Additional | 44611 | 0 | 中国大陆域名补充 | [common/CN_Additional.arrs](./CN_Additional.arrs) |
-| ChinaIP | 5424 | 0 | 中国大陆 IP CIDR | [common/ChinaIP.arrs](./ChinaIP.arrs) |
+| ChinaIP | 5431 | 0 | 中国大陆 IP CIDR | [common/ChinaIP.arrs](./ChinaIP.arrs) |
 | Lan | 14 | 0 | 局域网和私有地址 | [common/Lan.arrs](./Lan.arrs) |
 | Game | 612 | 0 | 游戏平台集合 | [common/Game.arrs](./Game.arrs) |
 | Steam | 69 | 0 | Steam | [common/Steam.arrs](./Steam.arrs) |
@@ -43,7 +43,7 @@
 | Cloudflare | 65 | 0 | Cloudflare | [common/Cloudflare.arrs](./Cloudflare.arrs) |
 | ChatGPT | 54 | 2 | OpenAI / ChatGPT / Codex | [common/ChatGPT.arrs](./ChatGPT.arrs) |
 | Claude | 38 | 1 | Anthropic / Claude / Claude Code | [common/Claude.arrs](./Claude.arrs) |
-| Gemini | 51 | 0 | Google AI / Gemini / AI Studio / NotebookLM | [common/Gemini.arrs](./Gemini.arrs) |
+| Gemini | 58 | 0 | Google AI / Gemini / AI Studio / NotebookLM | [common/Gemini.arrs](./Gemini.arrs) |
 | Grok | 5 | 0 | xAI / Grok | [common/Grok.arrs](./Grok.arrs) |
 | Muse | 7 | 0 | Meta Muse / Meta AI | [common/Muse.arrs](./Muse.arrs) |
 | Perplexity | 5 | 0 | Perplexity AI | [common/Perplexity.arrs](./Perplexity.arrs) |
@@ -51,5 +51,5 @@
 | Cursor | 6 | 0 | Cursor AI editor | [common/Cursor.arrs](./Cursor.arrs) |
 | Emby | 51 | 1 | Emby | [common/Emby.arrs](./Emby.arrs) |
 | CN_Accelerated | 60275 | 0 | 中国大陆 DNS 加速域名补充 | [common/CN_Accelerated.arrs](./CN_Accelerated.arrs) |
-| GeoIP_CN | 5594 | 0 | GeoIP 中国大陆 IP CIDR | [common/GeoIP_CN.arrs](./GeoIP_CN.arrs) |
+| GeoIP_CN | 5601 | 0 | GeoIP 中国大陆 IP CIDR | [common/GeoIP_CN.arrs](./GeoIP_CN.arrs) |
 | Geosite_CN | 5573 | 3 | Geosite 中国大陆域名规则 | [common/Geosite_CN.arrs](./Geosite_CN.arrs) |

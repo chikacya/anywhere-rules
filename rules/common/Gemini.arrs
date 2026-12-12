@@ -1,7 +1,7 @@
 # NAME: Gemini
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: Google AI / Gemini / AI Studio / NotebookLM
-# RULES: 51
+# RULES: 58
 # SKIPPED: 0
 # SOURCES:
 # - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Gemini/Gemini.list
@@ -21,7 +21,10 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, geller-pa.googleapis.com
 2, generativelanguage.googleapis.com
 2, robinfrontend-pa.googleapis.com
+2, alkalicore-pa.clients.google.com
 2, alkalicore-pa.clients6.google.com
+2, alkalimakersuite-pa.clients.google.com
+2, webchannel-alkalimakersuite-pa.clients.google.com
 2, webchannel-alkalimakersuite-pa.clients6.google.com
 2, ai.studio
 2, aistudio.google.com
@@ -49,13 +52,17 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, flow.google
 2, flow.google.com
 2, aisandbox-pa.googleapis.com
+2, aicode.clients.google.com
+2, aicode.clients6.google.com
 2, aicode.googleapis.com
 2, aida.googleapis.com
 2, opal.google
 2, opal.google.com
 2, antigravity-pa.googleapis.com
 2, antigravity.googleapis.com
+2, antigravity.static.usercontent.goog
 2, antigravity.google
+2, antigravity.google.com
 2, antigravity-unleash.goog
 2, stitch.withgoogle.com
 2, gemma.ai

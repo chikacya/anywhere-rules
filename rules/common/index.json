@@ -1,6 +1,6 @@
 {
   "total_files": 49,
-  "total_rules": 146321,
+  "total_rules": 146344,
   "total_skipped": 76,
   "files": [
     {
@@ -92,7 +92,7 @@
       "name": "GFW",
       "description": "GFW 域名列表",
       "output_path": "common/GFW.arrs",
-      "rule_count": 4487,
+      "rule_count": 4489,
       "skipped_count": 0,
       "unsupported_types": {},
       "sources": [
@@ -390,7 +390,7 @@
       "name": "ChinaIP",
       "description": "中国大陆 IP CIDR",
       "output_path": "common/ChinaIP.arrs",
-      "rule_count": 5424,
+      "rule_count": 5431,
       "skipped_count": 0,
       "unsupported_types": {},
       "sources": [
@@ -488,7 +488,7 @@
       "name": "Gemini",
       "description": "Google AI / Gemini / AI Studio / NotebookLM",
       "output_path": "common/Gemini.arrs",
-      "rule_count": 51,
+      "rule_count": 58,
       "skipped_count": 0,
       "unsupported_types": {},
       "sources": [
@@ -585,7 +585,7 @@
       "name": "GeoIP_CN",
       "description": "GeoIP 中国大陆 IP CIDR",
       "output_path": "common/GeoIP_CN.arrs",
-      "rule_count": 5594,
+      "rule_count": 5601,
       "skipped_count": 0,
       "unsupported_types": {},
       "sources": [

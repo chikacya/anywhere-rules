@@ -1,7 +1,7 @@
 # NAME: GFW
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: GFW 域名列表
-# RULES: 4487
+# RULES: 4489
 # SKIPPED: 0
 # SOURCES:
 # - https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/gfw.txt
@@ -618,6 +618,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, businessinsider.com
 2, businesstoday.com.tw
 2, busu.org
+2, buygpt.pro
 2, buzzorange.com
 2, buzzsprout.com
 2, bvpn.com
@@ -860,6 +861,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, codeskulptor.org
 2, cofacts.tw
 2, coffeemanga.to
+2, cohere.com
 2, coinbase.com
 2, coinbene.com
 2, coinex.com
