@@ -11,7 +11,6 @@ name = 彩云天气去广告
 hostname = wrapper.cyapi.cn, api.caiyunapp.com, starplucker.cyapi.cn, ad.cyapi.cn
 
 0, 0, ^https?://api\.caiyunapp\.com/v1/activity(?:[/?#]|$), 2, {}
-0, 0, ^https?://wrapper\.cyapi\.cn/v1/activity(?:[/?#]|$), 2, "{""status"":""ok"",""interval"":99999999999999,""id"":""65313ba218edd12649a73027"",""activities"":[{""items"":[{""text"":"""",""image_light"":""https://raw.githubusercontent.com/Keywos/rule/main/mocks/reject-img.gif"",""link"":"""",""activity_name"":"""",""id"":""1"",""image_dark"":""""}],""type"":""activity_icon"",""name"":"""",""carousel"":""5000""}]}"
 0, 0, ^https?://(?:wrapper\.cyapi\.cn|api\.caiyunapp\.com)/v\d+/activity\?[^#]*type_id=A03(?:[&#]|$), 2, "{""status"":""ok"",""activities"":[{""type"":""tabbar"",""name"":""aichat"",""feature"":false}]}"
 0, 0, ^https?://(?:wrapper\.cyapi\.cn|api\.caiyunapp\.com)/v\d+/activity(?:[/?#]|$), 2, "{""status"":""ok"",""activities"":[{""items"":[{}]}]}"
 0, 0, ^https?://starplucker\.cyapi\.cn/v\d+/operation/homefeatures(?:[/?#]|$), 2, "{""data"":[]}"
