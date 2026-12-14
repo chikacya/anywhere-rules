@@ -23,6 +23,8 @@
 
 导入路由规则后，请根据自己的配置选择策略。部分规则集会指定初始路由策略，其他规则集需要在 Anywhere 中分配策略。
 
+使用 Chrome 内置 Gemini 时，请将 Gemini 指向支持该服务的节点。如果同时使用 Direct，请在 Anywhere 路由列表中将 Gemini 排在 Direct 上方，以便共享的 `clientservices.googleapis.com` 使用 Gemini 的策略。该域名和其他 Gemini 补充域名也用于 Chrome 或 Google 的其他功能，会整体采用 Gemini 策略；其他更高层级规则仍可能优先匹配。
+
 MITM 模块可以同时包含 MITM 规则及配套路由规则。如果此前已单独导入相同规则，请停用旧副本，避免重复匹配。MITM 规则为实验性内容，仅供学习交流；请只在有权检查的流量上启用。
 
 ## 说明

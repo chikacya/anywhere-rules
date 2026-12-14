@@ -43,7 +43,7 @@
 | Cloudflare | 65 | 0 | Cloudflare | [common/Cloudflare.arrs](./Cloudflare.arrs) |
 | ChatGPT | 54 | 2 | OpenAI / ChatGPT / Codex | [common/ChatGPT.arrs](./ChatGPT.arrs) |
 | Claude | 38 | 1 | Anthropic / Claude / Claude Code | [common/Claude.arrs](./Claude.arrs) |
-| Gemini | 58 | 0 | Google AI / Gemini / AI Studio / NotebookLM | [common/Gemini.arrs](./Gemini.arrs) |
+| Gemini | 62 | 0 | Google AI / Gemini / AI Studio / NotebookLM | [common/Gemini.arrs](./Gemini.arrs) |
 | Grok | 5 | 0 | xAI / Grok | [common/Grok.arrs](./Grok.arrs) |
 | Muse | 7 | 0 | Meta Muse / Meta AI | [common/Muse.arrs](./Muse.arrs) |
 | Perplexity | 5 | 0 | Perplexity AI | [common/Perplexity.arrs](./Perplexity.arrs) |

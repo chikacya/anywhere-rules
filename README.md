@@ -23,6 +23,8 @@ Visit [Anywhere Hub](https://anywhere-hub.chikacya.indevs.in/) to browse and imp
 
 After importing routing rules, choose the policy that matches your configuration. Some sets specify an initial routing policy; others need one assigned in Anywhere.
 
+For Gemini in Chrome, assign Gemini to a node in a supported region. If you also use Direct, place Gemini above Direct in Anywhere's routing list so the shared `clientservices.googleapis.com` uses the Gemini policy. That domain and the other Gemini supplemental domains also serve other Chrome or Google features and will use the Gemini policy as a whole; rules in higher tiers may still take precedence.
+
 MITM modules can include both MITM and associated routing rules. If you previously imported the same rules separately, disable the old copies to avoid duplicate matches. MITM rules are experimental and are provided for learning and research only. Only enable MITM for traffic you are allowed to inspect.
 
 ## Notes

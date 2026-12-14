@@ -42,7 +42,13 @@ AI_RULE_SETS = [
     {
         "name": "Gemini", "description": "Google AI / Gemini / AI Studio / NotebookLM",
         "sources": [BM + "Gemini/Gemini.list", "v2fly:" + V2 + "google-deepmind"],
-        "extra_rules": ["PROCESS-NAME,Antigravity"],
+        "extra_rules": [
+            "DOMAIN-SUFFIX,clientservices.googleapis.com",
+            "DOMAIN-SUFFIX,optimizationguide-pa.googleapis.com",
+            "DOMAIN-SUFFIX,optimizationguide-pa.clients6.google.com",
+            "DOMAIN-SUFFIX,ogs.google.com",
+            "PROCESS-NAME,Antigravity",
+        ],
         "excluded_values": ["apis.google.com", "colab", "developerprofiles", "generativelanguage"],
     },
     {"name": "Grok", "description": "xAI / Grok", "sources": ["v2fly:" + V2 + "xai"]},

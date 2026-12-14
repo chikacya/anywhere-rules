@@ -1,6 +1,6 @@
 {
   "total_files": 49,
-  "total_rules": 146344,
+  "total_rules": 146348,
   "total_skipped": 76,
   "files": [
     {
@@ -488,7 +488,7 @@
       "name": "Gemini",
       "description": "Google AI / Gemini / AI Studio / NotebookLM",
       "output_path": "common/Gemini.arrs",
-      "rule_count": 58,
+      "rule_count": 62,
       "skipped_count": 0,
       "unsupported_types": {},
       "sources": [
