@@ -2,8 +2,8 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: Geosite 中国大陆域名规则
 # GEOSITE-CODE: GEOLOCATION-CN
-# RULES: 5573
-# SOURCE-RULES: 5576
+# RULES: 5571
+# SOURCE-RULES: 5574
 # SKIPPED: 3
 # SKIPPED-TYPES: Regex=3
 # SOURCES:
@@ -379,7 +379,6 @@ routing = 1
 2, 8btc.com
 2, 8m2.net
 2, 8uri.cn
-2, 900.la
 2, 900cha.com
 2, 91.com
 2, 917.com
@@ -503,7 +502,6 @@ routing = 1
 2, akspeedy.com
 2, aldwx.com
 2, ali213.net
-2, alicloudccp.com
 2, aligames.com
 2, alipan.com
 2, alittle-tea.com
