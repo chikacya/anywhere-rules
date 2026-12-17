@@ -1,6 +1,6 @@
 {
   "total_files": 49,
-  "total_rules": 146346,
+  "total_rules": 149353,
   "total_skipped": 76,
   "files": [
     {
@@ -35,7 +35,7 @@
       "name": "PCDN",
       "description": "PCDN 拦截",
       "output_path": "common/PCDN.arrs",
-      "rule_count": 44,
+      "rule_count": 43,
       "skipped_count": 7,
       "unsupported_types": {
         "DOMAIN-WILDCARD": 7
@@ -48,7 +48,7 @@
       "name": "AI",
       "description": "常见 AI 服务",
       "output_path": "common/AI.arrs",
-      "rule_count": 64,
+      "rule_count": 63,
       "skipped_count": 1,
       "unsupported_types": {
         "URL-REGEX": 1
@@ -64,7 +64,7 @@
       "name": "Proxy",
       "description": "常用代理域名集合",
       "output_path": "common/Proxy.arrs",
-      "rule_count": 1367,
+      "rule_count": 1366,
       "skipped_count": 2,
       "unsupported_types": {
         "USER-AGENT": 2
@@ -78,7 +78,7 @@
       "name": "ProxyGFW",
       "description": "GFW 代理集合",
       "output_path": "common/ProxyGFW.arrs",
-      "rule_count": 7955,
+      "rule_count": 7954,
       "skipped_count": 1,
       "unsupported_types": {
         "USER-AGENT": 1
@@ -92,7 +92,7 @@
       "name": "GFW",
       "description": "GFW 域名列表",
       "output_path": "common/GFW.arrs",
-      "rule_count": 4489,
+      "rule_count": 4490,
       "skipped_count": 0,
       "unsupported_types": {},
       "sources": [
@@ -114,7 +114,7 @@
       "name": "AppleCN",
       "description": "苹果中国和苹果 CDN 直连",
       "output_path": "common/AppleCN.arrs",
-      "rule_count": 10,
+      "rule_count": 9,
       "skipped_count": 0,
       "unsupported_types": {},
       "sources": [
@@ -153,7 +153,7 @@
       "name": "AppleServices",
       "description": "苹果系统服务",
       "output_path": "common/AppleServices.arrs",
-      "rule_count": 18,
+      "rule_count": 17,
       "skipped_count": 8,
       "unsupported_types": {
         "PROCESS-NAME": 8
@@ -365,7 +365,7 @@
       "name": "ChinaDomain",
       "description": "中国大陆常见域名直连",
       "output_path": "common/ChinaDomain.arrs",
-      "rule_count": 875,
+      "rule_count": 874,
       "skipped_count": 4,
       "unsupported_types": {
         "DOMAIN-WILDCARD": 1,
@@ -390,7 +390,7 @@
       "name": "ChinaIP",
       "description": "中国大陆 IP CIDR",
       "output_path": "common/ChinaIP.arrs",
-      "rule_count": 5431,
+      "rule_count": 5427,
       "skipped_count": 0,
       "unsupported_types": {},
       "sources": [
@@ -596,7 +596,7 @@
       "name": "Geosite_CN",
       "description": "Geosite 中国大陆域名规则",
       "output_path": "common/Geosite_CN.arrs",
-      "rule_count": 5574,
+      "rule_count": 8591,
       "skipped_count": 3,
       "unsupported_types": {
         "Regex": 3

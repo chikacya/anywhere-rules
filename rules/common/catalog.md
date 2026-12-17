@@ -6,16 +6,16 @@
 | --- | ---: | ---: | --- | --- |
 | Reject | 6723 | 1 | 广告、恶意站点和跟踪拦截基础集合 | [common/Reject.arrs](./Reject.arrs) |
 | Ads_AWAvenue | 977 | 0 | 秋风广告规则 AWAvenue | [common/Ads_AWAvenue.arrs](./Ads_AWAvenue.arrs) |
-| PCDN | 44 | 7 | PCDN 拦截 | [common/PCDN.arrs](./PCDN.arrs) |
-| AI | 64 | 1 | 常见 AI 服务 | [common/AI.arrs](./AI.arrs) |
-| Proxy | 1367 | 2 | 常用代理域名集合 | [common/Proxy.arrs](./Proxy.arrs) |
-| ProxyGFW | 7955 | 1 | GFW 代理集合 | [common/ProxyGFW.arrs](./ProxyGFW.arrs) |
-| GFW | 4489 | 0 | GFW 域名列表 | [common/GFW.arrs](./GFW.arrs) |
+| PCDN | 43 | 7 | PCDN 拦截 | [common/PCDN.arrs](./PCDN.arrs) |
+| AI | 63 | 1 | 常见 AI 服务 | [common/AI.arrs](./AI.arrs) |
+| Proxy | 1366 | 2 | 常用代理域名集合 | [common/Proxy.arrs](./Proxy.arrs) |
+| ProxyGFW | 7954 | 1 | GFW 代理集合 | [common/ProxyGFW.arrs](./ProxyGFW.arrs) |
+| GFW | 4490 | 0 | GFW 域名列表 | [common/GFW.arrs](./GFW.arrs) |
 | Direct | 34 | 0 | 常用直连补充 | [common/Direct.arrs](./Direct.arrs) |
-| AppleCN | 10 | 0 | 苹果中国和苹果 CDN 直连 | [common/AppleCN.arrs](./AppleCN.arrs) |
+| AppleCN | 9 | 0 | 苹果中国和苹果 CDN 直连 | [common/AppleCN.arrs](./AppleCN.arrs) |
 | AppleProxy | 39 | 6 | 需要代理的苹果服务 | [common/AppleProxy.arrs](./AppleProxy.arrs) |
 | Apple | 44 | 23 | 苹果基础服务 | [common/Apple.arrs](./Apple.arrs) |
-| AppleServices | 18 | 8 | 苹果系统服务 | [common/AppleServices.arrs](./AppleServices.arrs) |
+| AppleServices | 17 | 8 | 苹果系统服务 | [common/AppleServices.arrs](./AppleServices.arrs) |
 | AppleMusic | 10 | 1 | Apple Music | [common/AppleMusic.arrs](./AppleMusic.arrs) |
 | Google | 25 | 0 | Google 服务 | [common/Google.arrs](./Google.arrs) |
 | YouTube | 14 | 0 | YouTube | [common/YouTube.arrs](./YouTube.arrs) |
@@ -33,9 +33,9 @@
 | TikTok | 81 | 2 | TikTok | [common/TikTok.arrs](./TikTok.arrs) |
 | Bilibili | 21 | 0 | Bilibili | [common/Bilibili.arrs](./Bilibili.arrs) |
 | WeChat | 339 | 2 | WeChat | [common/WeChat.arrs](./WeChat.arrs) |
-| ChinaDomain | 875 | 4 | 中国大陆常见域名直连 | [common/ChinaDomain.arrs](./ChinaDomain.arrs) |
+| ChinaDomain | 874 | 4 | 中国大陆常见域名直连 | [common/ChinaDomain.arrs](./ChinaDomain.arrs) |
 | CN_Additional | 44611 | 0 | 中国大陆域名补充 | [common/CN_Additional.arrs](./CN_Additional.arrs) |
-| ChinaIP | 5431 | 0 | 中国大陆 IP CIDR | [common/ChinaIP.arrs](./ChinaIP.arrs) |
+| ChinaIP | 5427 | 0 | 中国大陆 IP CIDR | [common/ChinaIP.arrs](./ChinaIP.arrs) |
 | Lan | 14 | 0 | 局域网和私有地址 | [common/Lan.arrs](./Lan.arrs) |
 | Game | 612 | 0 | 游戏平台集合 | [common/Game.arrs](./Game.arrs) |
 | Steam | 69 | 0 | Steam | [common/Steam.arrs](./Steam.arrs) |
@@ -52,4 +52,4 @@
 | Emby | 51 | 1 | Emby | [common/Emby.arrs](./Emby.arrs) |
 | CN_Accelerated | 60275 | 0 | 中国大陆 DNS 加速域名补充 | [common/CN_Accelerated.arrs](./CN_Accelerated.arrs) |
 | GeoIP_CN | 5596 | 0 | GeoIP 中国大陆 IP CIDR | [common/GeoIP_CN.arrs](./GeoIP_CN.arrs) |
-| Geosite_CN | 5574 | 3 | Geosite 中国大陆域名规则 | [common/Geosite_CN.arrs](./Geosite_CN.arrs) |
+| Geosite_CN | 8591 | 3 | Geosite 中国大陆域名规则 | [common/Geosite_CN.arrs](./Geosite_CN.arrs) |
