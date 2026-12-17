@@ -41,7 +41,7 @@
 | Steam | 69 | 0 | Steam | [common/Steam.arrs](./Steam.arrs) |
 | PayPal | 247 | 1 | PayPal | [common/PayPal.arrs](./PayPal.arrs) |
 | Cloudflare | 65 | 0 | Cloudflare | [common/Cloudflare.arrs](./Cloudflare.arrs) |
-| ChatGPT | 54 | 2 | OpenAI / ChatGPT / Codex | [common/ChatGPT.arrs](./ChatGPT.arrs) |
+| ChatGPT | 55 | 2 | OpenAI / ChatGPT / Codex | [common/ChatGPT.arrs](./ChatGPT.arrs) |
 | Claude | 38 | 1 | Anthropic / Claude / Claude Code | [common/Claude.arrs](./Claude.arrs) |
 | Gemini | 63 | 0 | Google AI / Gemini / AI Studio / NotebookLM | [common/Gemini.arrs](./Gemini.arrs) |
 | Grok | 5 | 0 | xAI / Grok | [common/Grok.arrs](./Grok.arrs) |
@@ -51,5 +51,5 @@
 | Cursor | 6 | 0 | Cursor AI editor | [common/Cursor.arrs](./Cursor.arrs) |
 | Emby | 51 | 1 | Emby | [common/Emby.arrs](./Emby.arrs) |
 | CN_Accelerated | 60275 | 0 | 中国大陆 DNS 加速域名补充 | [common/CN_Accelerated.arrs](./CN_Accelerated.arrs) |
-| GeoIP_CN | 5601 | 0 | GeoIP 中国大陆 IP CIDR | [common/GeoIP_CN.arrs](./GeoIP_CN.arrs) |
-| Geosite_CN | 5571 | 3 | Geosite 中国大陆域名规则 | [common/Geosite_CN.arrs](./Geosite_CN.arrs) |
+| GeoIP_CN | 5596 | 0 | GeoIP 中国大陆 IP CIDR | [common/GeoIP_CN.arrs](./GeoIP_CN.arrs) |
+| Geosite_CN | 5574 | 3 | Geosite 中国大陆域名规则 | [common/Geosite_CN.arrs](./Geosite_CN.arrs) |

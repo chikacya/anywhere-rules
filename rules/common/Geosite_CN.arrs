@@ -2,8 +2,8 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: Geosite 中国大陆域名规则
 # GEOSITE-CODE: GEOLOCATION-CN
-# RULES: 5571
-# SOURCE-RULES: 5574
+# RULES: 5574
+# SOURCE-RULES: 5577
 # SKIPPED: 3
 # SKIPPED-TYPES: Regex=3
 # SOURCES:
@@ -582,6 +582,7 @@ routing = 1
 2, appjiagu.com
 2, applysquare.com
 2, applysquare.net
+2, appmiaoda.com
 2, appracle.com
 2, appsimg.com
 2, appvipshop.com
@@ -3418,6 +3419,7 @@ routing = 1
 2, mnc015.mcc460.pub.3gppnetwork.org
 2, mndqlib.net
 2, mnw.cn
+2, moark.com
 2, mob.com
 2, mobsdks.com
 2, modaiyun.com
@@ -4394,6 +4396,7 @@ routing = 1
 2, t3go.cn
 2, t8tms.com
 2, t9tms.com
+2, tabbit.com
 2, tacool.com
 2, tadu.com
 2, tai3.cn
