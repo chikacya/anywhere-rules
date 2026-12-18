@@ -1,7 +1,7 @@
 # NAME: GFW
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: GFW 域名列表
-# RULES: 4490
+# RULES: 4493
 # SKIPPED: 0
 # SOURCES:
 # - https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/gfw.txt
@@ -1144,6 +1144,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, eevpn.com
 2, efksoft.com
 2, efukt.com
+2, ehgt.org
 2, eic-av.com
 2, eireinikotaerukai.com
 2, eksisozluk.com
@@ -2156,6 +2157,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, itemfix.com
 2, itiger.com
 2, itigerup.com
+2, itsacg.com
 2, itshidden.com
 2, itweet.net
 2, iuhrdf.org
@@ -2724,6 +2726,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, nfscofficial.com
 2, nftstorage.link
 2, nga.mil
+2, nhentai.com
 2, nhentai.net
 2, nic.cz.cc
 2, nic.gov

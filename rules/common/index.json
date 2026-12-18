@@ -1,6 +1,6 @@
 {
   "total_files": 49,
-  "total_rules": 149353,
+  "total_rules": 149356,
   "total_skipped": 76,
   "files": [
     {
@@ -92,7 +92,7 @@
       "name": "GFW",
       "description": "GFW 域名列表",
       "output_path": "common/GFW.arrs",
-      "rule_count": 4490,
+      "rule_count": 4493,
       "skipped_count": 0,
       "unsupported_types": {},
       "sources": [
