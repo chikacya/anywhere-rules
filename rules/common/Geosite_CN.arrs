@@ -2,8 +2,8 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: Geosite 中国大陆域名规则
 # GEOSITE-CODE: GEOLOCATION-CN
-# RULES: 8591
-# SOURCE-RULES: 8594
+# RULES: 8593
+# SOURCE-RULES: 8596
 # SKIPPED: 3
 # SKIPPED-TYPES: Regex=3
 # SOURCES:
@@ -3048,6 +3048,8 @@ routing = 1
 2, fixdown.com
 2, fjctyiptv.cn
 2, fjsen.com
+2, flashcat.cloud
+2, flashduty.com
 2, flgff.cn
 2, fliggy.com
 2, flowus.cn

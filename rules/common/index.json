@@ -1,6 +1,6 @@
 {
   "total_files": 49,
-  "total_rules": 149356,
+  "total_rules": 149358,
   "total_skipped": 76,
   "files": [
     {
@@ -596,7 +596,7 @@
       "name": "Geosite_CN",
       "description": "Geosite 中国大陆域名规则",
       "output_path": "common/Geosite_CN.arrs",
-      "rule_count": 8591,
+      "rule_count": 8593,
       "skipped_count": 3,
       "unsupported_types": {
         "Regex": 3
