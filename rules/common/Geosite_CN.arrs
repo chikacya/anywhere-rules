@@ -2,8 +2,8 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: Geosite 中国大陆域名规则
 # GEOSITE-CODE: GEOLOCATION-CN
-# RULES: 8593
-# SOURCE-RULES: 8596
+# RULES: 8597
+# SOURCE-RULES: 8600
 # SKIPPED: 3
 # SKIPPED-TYPES: Regex=3
 # SOURCES:
@@ -3630,6 +3630,7 @@ routing = 1
 2, hitevision-solutions.com
 2, hitv.com
 2, hiu58.cn
+2, hivoice.cn
 2, hiyd.com
 2, hjapi.com
 2, hjfile.cn
@@ -6604,6 +6605,7 @@ routing = 1
 2, stdaily.com
 2, steam302.xyz
 2, steampp.net
+2, stepfun.com
 2, stkfanli.com
 2, sto-express.cn
 2, sto-express.com
@@ -7288,6 +7290,7 @@ routing = 1
 2, unisdigital.com
 2, unisemicon.com
 2, unisoc.com
+2, unisound.com
 2, unispc.com
 2, uniswdc.com
 2, unity.cn
@@ -8317,6 +8320,7 @@ routing = 1
 2, yunxinfw.com
 2, yunxiu.com
 2, yunzhijia.com
+2, yunzhisheng.cn
 2, yunzhuxue.com
 2, yupao.com
 2, yupaowang.com
