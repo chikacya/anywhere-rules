@@ -1,1 +1,13 @@
-{"version":1,"plugins":[]}
+{
+  "version": 1,
+  "plugins": [
+    {
+      "id": "rladmsrl.siri-llm",
+      "name": "Siri-LLM Anywhere",
+      "author": "Rladmsrl",
+      "homepage": "https://github.com/Rladmsrl/Siri-LLM-Anywhere",
+      "description": "将 Siri 千问接入用户配置的大模型，提供本地设置面板。",
+      "url": "https://raw.githubusercontent.com/Rladmsrl/Siri-LLM-Anywhere/main/Siri-LLM.amod"
+    }
+  ]
+}
