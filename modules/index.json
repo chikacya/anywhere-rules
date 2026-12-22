@@ -307,12 +307,12 @@
       "primary": "mitm/WangyiyunBlockADArg.amrs",
       "name": "网易云音乐去广告",
       "description": "来源：@ios151 ｜ 净化网易云音乐广告与推广，自定义首页及标签栏。 可配置标签显隐与名称，以及首页卡片和顶部入口。",
-      "sha256": "056a04cb3775cf2d8c5006fe887af67ee038222a8f987b8dbe523953a07c3b9b",
+      "sha256": "9cc213c4fc193b8e9caa125fced5891292768c6607beed4e9de17df1c090958f",
       "sources": [
         "mitm/WangyiyunBlockADArg.amrs",
         "mitm/WangyiyunReject.arrs"
       ],
-      "encodedBytes": 51084
+      "encodedBytes": 51503
     },
     "pinduoduo": {
       "path": "modules/PinduoduoBlockAD.amod",
