@@ -24,13 +24,20 @@ def validate_community_catalog(path):
         raise ValueError("Community catalog must have version 1 and a plugins array")
     ids = set()
     fields = {"id", "name", "author", "homepage", "description", "url"}
+    allowed_fields = fields | {"icon"}
     for entry in catalog["plugins"]:
-        if not isinstance(entry, dict) or set(entry) != fields or any(not isinstance(entry[field], str) or not entry[field].strip() or entry[field] != entry[field].strip() for field in fields):
-            raise ValueError("Community plugin must have six nonempty, trimmed string fields")
+        if (
+            not isinstance(entry, dict)
+            or not fields <= entry.keys() <= allowed_fields
+            or any(not isinstance(value, str) or not value or value != value.strip() for value in entry.values())
+        ):
+            raise ValueError("Community plugin must have six required string fields and may have an icon URL")
         if not COMMUNITY_ID.fullmatch(entry["id"]) or entry["id"] in ids:
             raise ValueError(f"Invalid or duplicate community plugin id: {entry['id']}")
         ids.add(entry["id"])
-        for field in ("homepage", "url"):
+        for field in ("homepage", "url", "icon"):
+            if field not in entry:
+                continue
             try:
                 parsed = urlsplit(entry[field])
                 valid = (parsed.scheme == "https" and bool(parsed.hostname) and not parsed.username and not parsed.password and not parsed.fragment and not any(char.isspace() or ord(char) < 32 for char in entry[field]))

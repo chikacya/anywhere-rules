@@ -2,7 +2,7 @@
 
 `community.json` is a manually maintained catalog of third-party native Anywhere modules. Add a plugin only with its author's permission. Installation and updates use the author's original HTTPS `.amod` URL; do not mirror or modify the module here.
 
-The version 1 JSON object has a `version` of `1` and a `plugins` array. Each entry contains exactly these nonempty, trimmed strings:
+The version 1 JSON object has a `version` of `1` and a `plugins` array. Each entry contains these nonempty, trimmed strings:
 
 | Field | Meaning |
 | --- | --- |
@@ -12,8 +12,9 @@ The version 1 JSON object has a `version` of `1` and a `plugins` array. Each ent
 | `homepage` | HTTPS project homepage. |
 | `description` | Short plugin description. |
 | `url` | Author's HTTPS subscription URL whose path ends in `.amod`; query parameters are allowed. |
+| `icon` | Optional HTTPS image URL. The Hub uses its own logo when this field is omitted or the image cannot be loaded. |
 
-Both URLs must have a host, contain no credentials or fragment, and contain no whitespace. Run `python3 scripts/build_hub_catalog.py` to validate the catalog and rebuild the existing Hub catalogs. The generator validates `community.json` without rewriting it; changing the file also triggers the Hub catalog workflow.
+All URLs must have a host, contain no credentials or fragment, and contain no whitespace. Run `python3 scripts/build_hub_catalog.py` to validate the catalog and rebuild the existing Hub catalogs. The generator validates `community.json` without rewriting it; changing the file also triggers the Hub catalog workflow.
 
 ## Proposing a plugin
 
