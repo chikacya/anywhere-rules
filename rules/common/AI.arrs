@@ -1,7 +1,7 @@
 # NAME: AI
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 常见 AI 服务
-# RULES: 63
+# RULES: 64
 # SKIPPED: 1
 # SKIPPED-TYPES: URL-REGEX=1
 # SOURCES:
@@ -64,6 +64,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, bridge.claudeusercontent.com
 2, server.self-serve.windsurf.com
 2, robinfrontend-pa.googleapis.com
+2, geminiweb-pa.clients6.google.com
 2, alkalicore-pa.clients6.google.com
 2, daily-cloudcode-pa.googleapis.com
 2, generativelanguage.googleapis.com

@@ -1,7 +1,7 @@
 # NAME: ChinaDomain
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国大陆常见域名直连
-# RULES: 874
+# RULES: 877
 # SKIPPED: 4
 # SKIPPED-TYPES: DOMAIN-WILDCARD=1, USER-AGENT=3
 # SOURCES:
@@ -334,6 +334,8 @@ routing = 1
 2, 123pan.com
 2, 163yun.com
 2, 360doc.com
+2, 71edge.com
+2, 71edge.net
 2, addlink.cn
 2, ali213.net
 2, aliapp.org
@@ -751,6 +753,7 @@ routing = 1
 2, wandoujia.com
 2, weathercn.com
 2, wmsjsteam.com
+2, wxlivecdn.com
 2, xinhuanet.com
 2, yangkeduo.com
 2, youzanyun.com
