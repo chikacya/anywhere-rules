@@ -1,6 +1,6 @@
 {
   "total_files": 49,
-  "total_rules": 149343,
+  "total_rules": 149323,
   "total_skipped": 76,
   "files": [
     {
@@ -390,7 +390,7 @@
       "name": "ChinaIP",
       "description": "中国大陆 IP CIDR",
       "output_path": "common/ChinaIP.arrs",
-      "rule_count": 5427,
+      "rule_count": 5404,
       "skipped_count": 0,
       "unsupported_types": {},
       "sources": [
@@ -488,7 +488,7 @@
       "name": "Gemini",
       "description": "Google AI / Gemini / AI Studio / NotebookLM",
       "output_path": "common/Gemini.arrs",
-      "rule_count": 63,
+      "rule_count": 66,
       "skipped_count": 0,
       "unsupported_types": {},
       "sources": [
