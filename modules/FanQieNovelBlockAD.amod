@@ -11,7 +11,7 @@ name = 番茄小说去广告
 hostname = pangolin-sdk-toutiao.com, pglstatp-toutiao.com, pstatp.com, gurd.snssdk.com, snssdk.com, byteimg.com, default.ixigua.com
 
 0, 0, ^https?://(?:effect|i|i-lq|is|is-lq|mcs|security|security-lq|tnc3-alisc1|tnc3-aliec2|vas)\.snssdk\.com(?:[/:?]|$), 2,
-0, 0, ^https?://default\.ixigua\.com(?:[/:?]|$), 2, 
+0, 0, ^https?://(?:[a-zA-Z0-9_-]+\.)*default\.ixigua\.com(?:[/:?]|$), 2,
 0, 0, ^https?://.+\.pangolin-sdk-toutiao\.com/api/ad/union/sdk/(?:get_ads|stats|settings)/, 2, 
 0, 0, ^https?://.+\.pglstatp-toutiao\.com/.+/toutiao\.mp4, 2, 
 0, 0, ^https?://.+\.(?:pglstatp-toutiao|pstatp)\.com/(?:obj|img)/(?:ad-app-package|ad)/.+, 3

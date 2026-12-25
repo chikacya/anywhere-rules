@@ -63,12 +63,12 @@
       "primary": "mitm/BilibiliBlockAD.amrs",
       "name": "哔哩哔哩去广告",
       "description": "来源：@kokoryh · @chikacya ｜ 净化哔哩哔哩推荐、动态、评论及播放相关推广。 可配置动态 UP 列表、评论净化及 SponsorBlock 空降助手。 ｜ 减少重复编译开销，改善脚本收尾与异常响应处理。",
-      "sha256": "af66a1d4348b3bd2c4062a9b235a044c2b8feaf8854b81c49026115933f52116",
+      "sha256": "50a2810c4bf653296bd1858cf3901def97ca401c078ccc53bc9fb24163ba680f",
       "sources": [
         "mitm/BilibiliBlockAD.amrs",
         "mitm/BilibiliReject.arrs"
       ],
-      "encodedBytes": 598380
+      "encodedBytes": 603136
     },
     "cainiao": {
       "path": "modules/CainiaoBlockAD.amod",
@@ -155,12 +155,12 @@
       "primary": "mitm/FanQieNovelBlockAD.amrs",
       "name": "番茄小说去广告",
       "description": "来源：@fmz200 ｜ 净化番茄小说广告及部分页面推广。",
-      "sha256": "87c546cfbe21bae9091049e77ec52024d5e4d43a402f9b5866e4ad4b238b1bc1",
+      "sha256": "7785dd78f7331f097403651d6291bda0acdef39c3a9e8e2ef33c058cd17d51a0",
       "sources": [
         "mitm/FanQieNovelBlockAD.amrs",
         "mitm/FanQieNovelReject.arrs"
       ],
-      "encodedBytes": 21399
+      "encodedBytes": 21421
     },
     "goodbility": {
       "path": "modules/GoodbilityUnlock.amod",
@@ -561,12 +561,12 @@
       "primary": "mitm/XimalayaBlockAD.amrs",
       "name": "喜马拉雅去广告",
       "description": "来源：@fmz200 ｜ 净化喜马拉雅广告及部分页面推广。",
-      "sha256": "8cc5aab0cc3afa758f213796ab6d76341283acffe0a1f4acd7f2c4963ae490ab",
+      "sha256": "383492a22d1a844befe086283a6bf11e2d575772cdb517e029f6715fa415cca3",
       "sources": [
         "mitm/XimalayaBlockAD.amrs",
         "mitm/XimalayaReject.arrs"
       ],
-      "encodedBytes": 13724
+      "encodedBytes": 13951
     },
     "youdao-dictionary": {
       "path": "modules/YoudaoDictionaryBlockAD.amod",
@@ -595,12 +595,12 @@
       "primary": "mitm/ZhihuBlockAD.amrs",
       "name": "知乎去广告",
       "description": "来源：@ddgksf2013 · @fmz200 ｜ 净化知乎开屏、信息流及页面推广。",
-      "sha256": "a98f6f30c2bb96cddf50589b778d821f0da9e3dda9151421daed6af4071f66c5",
+      "sha256": "fd07dd692ec08bdbb6872fb15eb3854d68e6d4b6749418156030335eada1fc54",
       "sources": [
         "mitm/ZhihuBlockAD.amrs",
         "mitm/ZhihuReject.arrs"
       ],
-      "encodedBytes": 31164
+      "encodedBytes": 31187
     },
     "zhuanzhuan": {
       "path": "modules/ZhuanZhuanBlockAD.amod",
