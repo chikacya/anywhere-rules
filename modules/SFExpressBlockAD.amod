@@ -10,7 +10,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAIAAABoJHXvAAAAAXNSR0IArs4c6QAAAAl
 name = 顺丰快递去广告
 hostname = ccsp-egmas.sf-express.com, ucmp.sf-express.com
 
-0, 0, ^https?://ucmp\.sf-express\.com/proxy/esgcempcore/memberGoods/pointMallService/goodsList(?:\?|$), 2, {}
-0, 0, ^https?://ccsp-egmas\.sf-express\.com/cx-app-video/video/app/video/labelClusterList(?:\?|$), 2, {}
-0, 0, ^https?://ccsp-egmas\.sf-express\.com/cx-app-base/base/app/ad/queryInfoFlow(?:\?|$), 2, {}
-0, 0, ^https?://ccsp-egmas\.sf-express\.com/cx-app-base/base/app/bms/queryRecommend(?:\?|$), 2, {}
+0, 0, ^https?:\/\/ucmp\.sf-express\.com\/proxy\/esgcempcore\/memberGoods\/pointMallService\/goodsList, 2, {}
+0, 0, ^https?:\/\/ccsp-egmas\.sf-express\.com\/cx-app-video\/video\/app\/video\/labelClusterList, 2, {}
+0, 0, ^https?:\/\/ccsp-egmas\.sf-express\.com\/cx-app-base\/base\/app\/ad\/queryInfoFlow, 2, {}
+0, 0, ^https?:\/\/ccsp-egmas\.sf-express\.com\/cx-app-base\/base\/app\/bms\/queryRecommend, 2, {}

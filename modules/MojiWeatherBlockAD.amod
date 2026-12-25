@@ -10,12 +10,9 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAIAAABoJHXvAAAAAXNSR0IArs4c6QAAAAl
 name = 墨迹天气去广告
 hostname = api.moji.com
 
-0, 0, ^https?://[^/]*api\.moji\.com/flycard/flyCard(?:[/?#]|$), 2,
-0, 0, ^https?://[^/]*api\.moji\.com/shortvideo(?:[/?#]|$), 2,
-0, 0, ^https?://[^/]*api\.moji\.com/json/advertising_goods(?:[/?#]|$), 2,
-0, 0, ^https?://[^/]*api\.moji\.com/forum(?:[/?#]|$), 2,
-0, 0, ^https?://[^/]*api\.moji\.com/user/dynamic_v\d+/json/someone_interest(?:[/?#]|$), 2,
-1, 100, ^https?://[^/]*api\.moji\.com/json/entrance/list(?:[?#]|$), ZnVuY3Rpb24gcHJvY2VzcyhjdHgpIHsKICBpZiAoY3R4LnBoYXNlICE9PSAicmVzcG9uc2UiIHx8ICFjdHguYm9keSkgcmV0dXJuOwogIHRyeSB7CiAgICB2YXIgYm9keSA9IEpTT04ucGFyc2UoQW55d2hlcmUuY29kZWMudXRmOC5kZWNvZGUoY3R4LmJvZHkpKTsKICAgIHZhciByZWdpb25zID0gYm9keS5lbnRyYW5jZV9yZWdpb25fcmVzX2xpc3Q7CiAgICBpZiAoIUFycmF5LmlzQXJyYXkocmVnaW9ucykpIHJldHVybjsKICAgIGJvZHkuZW50cmFuY2VfcmVnaW9uX3Jlc19saXN0ID0gcmVnaW9ucy5maWx0ZXIoZnVuY3Rpb24gKHJlZ2lvbikgewogICAgICByZXR1cm4gIXJlZ2lvbiB8fCAocmVnaW9uLnJlZ2lvbl9uYW1lICE9PSAi5bel5YW35Yy6IiAmJiByZWdpb24ucmVnaW9uX25hbWUgIT09ICLmiJHpobXpnaLnga/ms6EiICYmIHJlZ2lvbi5yZWdpb25fbmFtZSAhPT0gImJhbm5lcuWMuiIpOwogICAgfSk7CiAgICBjdHguYm9keSA9IEFueXdoZXJlLmNvZGVjLnV0ZjguZW5jb2RlKEpTT04uc3RyaW5naWZ5KGJvZHkpKTsKICAgIEFueXdoZXJlLmRvbmUoKTsKICB9IGNhdGNoIChfKSB7CiAgICByZXR1cm47CiAgfQp9Cg==
+0, 100, ^https?://(?:[^./:]+\.)*ad\.api\.moji\.com(?::\d+)?(?:/|$), ZnVuY3Rpb24gcHJvY2VzcyhjdHgpe0FueXdoZXJlLnJlc3BvbmQoe3N0YXR1czo0MDQsaGVhZGVyczpbXSxib2R5Om5ldyBVaW50OEFycmF5KCl9KTt9
+0, 100, ^https?://(?!(?:[^./:]+\.)*ad\.api\.moji\.com[:/])(?:[^./:]+\.)*api\.moji\.com/(?:flycard/flyCard|shortvideo|json/advertising_goods|forum|user/dynamic_v\d/json/someone_interest), ZnVuY3Rpb24gcHJvY2VzcyhjdHgpe0FueXdoZXJlLnJlc3BvbmQoe3N0YXR1czoyMDAsaGVhZGVyczpbXSxib2R5Om5ldyBVaW50OEFycmF5KCl9KTt9
+1, 100, ^https?://(?:[^./:]+\.)*api\.moji\.com/json/entrance/list(?:[?#]|$), ZnVuY3Rpb24gcHJvY2VzcyhjdHgpIHsKICBpZiAoY3R4LnBoYXNlICE9PSAicmVzcG9uc2UiIHx8ICFjdHguYm9keSkgcmV0dXJuOwogIHRyeSB7CiAgICB2YXIgYm9keSA9IEpTT04ucGFyc2UoQW55d2hlcmUuY29kZWMudXRmOC5kZWNvZGUoY3R4LmJvZHkpKTsKICAgIHZhciByZWdpb25zID0gYm9keS5lbnRyYW5jZV9yZWdpb25fcmVzX2xpc3Q7CiAgICBpZiAoIUFycmF5LmlzQXJyYXkocmVnaW9ucykpIHJldHVybjsKICAgIGJvZHkuZW50cmFuY2VfcmVnaW9uX3Jlc19saXN0ID0gcmVnaW9ucy5maWx0ZXIoZnVuY3Rpb24gKHJlZ2lvbikgewogICAgICByZXR1cm4gIXJlZ2lvbiB8fCAocmVnaW9uLnJlZ2lvbl9uYW1lICE9PSAi5bel5YW35Yy6IiAmJiByZWdpb24ucmVnaW9uX25hbWUgIT09ICLmiJHpobXpnaLnga/ms6EiICYmIHJlZ2lvbi5yZWdpb25fbmFtZSAhPT0gImJhbm5lcuWMuiIpOwogICAgfSk7CiAgICBjdHguYm9keSA9IEFueXdoZXJlLmNvZGVjLnV0ZjguZW5jb2RlKEpTT04uc3RyaW5naWZ5KGJvZHkpKTsKICAgIEFueXdoZXJlLmRvbmUoKTsKICB9IGNhdGNoIChfKSB7CiAgICByZXR1cm47CiAgfQp9Cg==
 
 [Routing]
 # 墨迹天气去广告 - Anywhere Routing RuleSet

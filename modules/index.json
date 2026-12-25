@@ -6,23 +6,23 @@
       "primary": "mitm/AliyunDriveBlockAD.amrs",
       "name": "阿里云盘去广告",
       "description": "来源：@fmz200 ｜ 精简阿里云盘开屏及页面推广内容。",
-      "sha256": "93d48ecdc8524dcf6e56c42e9c081c8f0cb445bb8b88b4991e69ba8dde93f6de",
+      "sha256": "c23d2a0af06a28e96fb433842b9425e794a3ec3f8d5ea097bb95f247422d5acd",
       "sources": [
         "mitm/AliyunDriveBlockAD.amrs"
       ],
-      "encodedBytes": 20102
+      "encodedBytes": 20146
     },
     "amap": {
       "path": "modules/AmapBlockAD.amod",
       "primary": "mitm/AmapBlockAD.amrs",
       "name": "高德地图去广告",
       "description": "来源：@RuCu6 · @ddgksf2013 ｜ 净化高德地图广告、推广入口及部分页面内容。",
-      "sha256": "36fa4e0ed7b21a53665377ab721829b747526ec3ea10f5132a4cbb0cbac8f657",
+      "sha256": "33eae4cada797962bfc67dc28eff1c99cb6fc63bb319b352bdaf7026e2993f80",
       "sources": [
         "mitm/AmapBlockAD.amrs",
         "mitm/AmapReject.arrs"
       ],
-      "encodedBytes": 45935
+      "encodedBytes": 46409
     },
     "baidu-map": {
       "path": "modules/BaiduMapBlockAD.amod",
@@ -75,12 +75,12 @@
       "primary": "mitm/CainiaoBlockAD.amrs",
       "name": "菜鸟去广告",
       "description": "来源：@chikacya ｜ 净化菜鸟开屏、首页及页面推广内容。",
-      "sha256": "cfed1f01e2dee43910572452e936df6459de2fed01e2dc1ca2695e316c777222",
+      "sha256": "e70a9c77a5a4d654b0bd990e61b63068fbdf8a98cd50f8d4840ddbf1135d3e93",
       "sources": [
         "mitm/CainiaoBlockAD.amrs",
         "mitm/CainiaoReject.arrs"
       ],
-      "encodedBytes": 14026
+      "encodedBytes": 14521
     },
     "caiyun-weather": {
       "path": "modules/CaiYunWeatherBlockAD.amod",
@@ -189,12 +189,12 @@
       "primary": "mitm/HupuBlockAD.amrs",
       "name": "虎扑去广告",
       "description": "来源：@fmz200 ｜ 净化虎扑开屏、信息流及页面广告。",
-      "sha256": "0849aadcdb531956a6d8b7e95bfab9215360f92810640a6ebb9be6261a616972",
+      "sha256": "f184d0692de489aaa3d78733d538b5e8466de22d1673267a407460a7395c695d",
       "sources": [
         "mitm/HupuBlockAD.amrs",
         "mitm/HupuReject.arrs"
       ],
-      "encodedBytes": 13392
+      "encodedBytes": 13395
     },
     "iqiyi": {
       "path": "modules/iQIYIBlockAD.amod",
@@ -295,12 +295,12 @@
       "primary": "mitm/MojiWeatherBlockAD.amrs",
       "name": "墨迹天气去广告",
       "description": "来源：@ddgksf2013 · @fmz200 ｜ 净化墨迹天气开屏及页面推广内容。",
-      "sha256": "e950a3abdb7fae92e882cb5f203e1e2004dd818fb8be953d6de142cf4537b231",
+      "sha256": "6b83dac868f1b29aa90d0549bfe0687f2770361563363ac60b397dcdea4a0060",
       "sources": [
         "mitm/MojiWeatherBlockAD.amrs",
         "mitm/MojiWeatherReject.arrs"
       ],
-      "encodedBytes": 10032
+      "encodedBytes": 9769
     },
     "netease-cloudmusic": {
       "path": "modules/WangyiyunBlockADArg.amod",
@@ -412,11 +412,11 @@
       "primary": "mitm/SFExpressBlockAD.amrs",
       "name": "顺丰快递去广告",
       "description": "来源：@fmz200 ｜ 净化顺丰快递广告及页面推广内容。",
-      "sha256": "f3168e08b76af11ee32b3aa0b44ee7cda6e11a94bd55407a4ee459ecbb0962bf",
+      "sha256": "96e84f0468c0de40502597e59f96352d0a0d89c8d34a10fbdfa2f53efd331f87",
       "sources": [
         "mitm/SFExpressBlockAD.amrs"
       ],
-      "encodedBytes": 8848
+      "encodedBytes": 8868
     },
     "smzdm": {
       "path": "modules/SMZDMBlockAD.amod",
@@ -458,13 +458,13 @@
       "primary": "mitm/StartupAds.amrs",
       "name": "应用开屏去广告",
       "description": "来源：@ddgksf2013 · @chikacya ｜ 净化多款应用的开屏广告。 可按应用自由选择组合，或导入全部应用。 ｜ 支持按应用自由组合、全选导入及订阅更新。",
-      "sha256": "64b2079f194c130800e2a31a554589338ede7d2b777eca3f817f9d056ec464e5",
+      "sha256": "e058e3d2f40507e3a2e5fae826df7d98a4b4233f4c03df91cd28cc10047e937a",
       "sources": [
         "mitm/StartupAds.amrs",
         "mitm/StartupAdsDirect.arrs",
         "mitm/StartupAdsReject.arrs"
       ],
-      "encodedBytes": 227544
+      "encodedBytes": 227866
     },
     "telegram-swiftgram": {
       "path": "modules/TelegramToSwiftgram.amod",
@@ -504,12 +504,12 @@
       "primary": "mitm/WeiboBlockAD.amrs",
       "name": "微博与 VVebo 去广告净化",
       "description": "来源：@fmz200 · @zmqcherish · @suiyuran · @chikacya ｜ 净化微博与 VVebo 的动态、信息流及页面推广。 可配置首页分组清理。 ｜ 补齐动态广告清理，恢复首页分组清理并减少无效处理。",
-      "sha256": "5923e86b4f168cacf28b1a4c186dca755dec99033266b3d1ebd24e611efddf11",
+      "sha256": "5e96c9e70ec71c6ac2a1100ef8b764a1a5bf9a4ca60532f6b15f0b31f9b056aa",
       "sources": [
         "mitm/WeiboBlockAD.amrs",
         "mitm/WeiboReject.arrs"
       ],
-      "encodedBytes": 136235
+      "encodedBytes": 136359
     },
     "wloc": {
       "path": "modules/AppleWLOCArg.amod",
@@ -527,23 +527,23 @@
       "primary": "mitm/XwebBlockAD.amrs",
       "name": "X 网页版去广告",
       "description": "来源：@fmz200 ｜ 净化 X 网页版的信息流广告。",
-      "sha256": "23ce502833892a63dfe1c7b2d336410ad7dbcb3730c38329b8c1ceb83d7de60b",
+      "sha256": "07d107a6d49796c96df70c41192a271d45fdfdc7e901b8f1d7fdf5ace28c6826",
       "sources": [
         "mitm/XwebBlockAD.amrs"
       ],
-      "encodedBytes": 26301
+      "encodedBytes": 26260
     },
     "xiaohongshu": {
       "path": "modules/XiaohongshuBlockAD.amod",
       "primary": "mitm/XiaohongshuBlockAD.amrs",
       "name": "小红书去广告与去水印",
       "description": "来源：@fmz200 · @chikacya ｜ 净化小红书广告与推广，移除图片及视频水印。 ｜ 修正广告清理范围，保留正常笔记、Live 动图及视频内容。",
-      "sha256": "d6e54835fffb346c442dea13b9692ba71cb62b3f453ab8a033dd28d87cf64240",
+      "sha256": "40bbc6504ccb6cc306d0cd82bb1072ffdee5ef0f14279f3571794d7be9a699ec",
       "sources": [
         "mitm/XiaohongshuBlockAD.amrs",
         "mitm/XiaohongshuReject.arrs"
       ],
-      "encodedBytes": 41206
+      "encodedBytes": 41640
     },
     "xiaoyuzhou": {
       "path": "modules/XiaoYuZhouBlockAD.amod",
@@ -561,12 +561,12 @@
       "primary": "mitm/XimalayaBlockAD.amrs",
       "name": "喜马拉雅去广告",
       "description": "来源：@fmz200 ｜ 净化喜马拉雅广告及部分页面推广。",
-      "sha256": "52a64edde29544ec9b320b48523cc487c1560c5a0e10d6ae94178f39b6aeba45",
+      "sha256": "8cc5aab0cc3afa758f213796ab6d76341283acffe0a1f4acd7f2c4963ae490ab",
       "sources": [
         "mitm/XimalayaBlockAD.amrs",
         "mitm/XimalayaReject.arrs"
       ],
-      "encodedBytes": 12664
+      "encodedBytes": 13724
     },
     "youdao-dictionary": {
       "path": "modules/YoudaoDictionaryBlockAD.amod",
