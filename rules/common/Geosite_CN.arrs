@@ -2,8 +2,8 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: Geosite 中国大陆域名规则
 # GEOSITE-CODE: GEOLOCATION-CN
-# RULES: 8597
-# SOURCE-RULES: 8600
+# RULES: 8599
+# SOURCE-RULES: 8602
 # SKIPPED: 3
 # SKIPPED-TYPES: Regex=3
 # SOURCES:
@@ -3261,6 +3261,7 @@ routing = 1
 2, geektool.top
 2, geely.com
 2, geetest.com
+2, geevisit.com
 2, gefund.com.cn
 2, gei6.com
 2, geilicdn.com
@@ -3394,6 +3395,7 @@ routing = 1
 2, gsadds.com
 2, gsctyiptv.cn
 2, gseen.com
+2, gsensebot.com
 2, gsgh.cn
 2, gsjtyiptv.cn
 2, gslbdns.com

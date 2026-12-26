@@ -1,8 +1,9 @@
 # NAME: GFW
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: GFW 域名列表
-# RULES: 4493
-# SKIPPED: 0
+# RULES: 4494
+# SKIPPED: 3
+# SKIPPED-TYPES: UNKNOWN=3
 # SOURCES:
 # - https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/gfw.txt
 
@@ -4159,6 +4160,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, weijingsheng.org
 2, weiming.info
 2, weisuo.ws
+2, welib.gl
 2, welt.de
 2, wemigrate.org
 2, wengewang.org

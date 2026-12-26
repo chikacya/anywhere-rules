@@ -1,7 +1,7 @@
 {
   "total_files": 49,
-  "total_rules": 149323,
-  "total_skipped": 76,
+  "total_rules": 149326,
+  "total_skipped": 79,
   "files": [
     {
       "name": "Reject",
@@ -92,9 +92,11 @@
       "name": "GFW",
       "description": "GFW 域名列表",
       "output_path": "common/GFW.arrs",
-      "rule_count": 4493,
-      "skipped_count": 0,
-      "unsupported_types": {},
+      "rule_count": 4494,
+      "skipped_count": 3,
+      "unsupported_types": {
+        "UNKNOWN": 3
+      },
       "sources": [
         "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/gfw.txt"
       ]
@@ -596,7 +598,7 @@
       "name": "Geosite_CN",
       "description": "Geosite 中国大陆域名规则",
       "output_path": "common/Geosite_CN.arrs",
-      "rule_count": 8597,
+      "rule_count": 8599,
       "skipped_count": 3,
       "unsupported_types": {
         "Regex": 3
