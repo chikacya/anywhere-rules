@@ -823,6 +823,51 @@
         "mitm/SamsClubBlockAD.amrs"
       ],
       "encodedBytes": 29211
+    },
+    "atour": {
+      "path": "modules/AtourBlockAD.amod",
+      "primary": "mitm/AtourBlockAD.amrs",
+      "name": "亚朵去广告",
+      "description": "来源：@杏九 ｜ 净化首页、搜索和个人页，支持十项独立开关。",
+      "sha256": "420008417562630eec9ff61ebce20da79aec569475c5c91426d549509f7a5972",
+      "sources": [
+        "mitm/AtourBlockAD.amrs"
+      ],
+      "encodedBytes": 25191
+    },
+    "pizzahut": {
+      "path": "modules/PizzaHutBlockAD.amod",
+      "primary": "mitm/PizzaHutBlockAD.amrs",
+      "name": "必胜客去广告",
+      "description": "来源：@杏九 ｜ 清理开屏、营销弹窗与浮窗，可配置首页和会员页六项内容。",
+      "sha256": "c0700b769b57d832b4e149a08174835ad4878d1b213213e09e70216027246f4b",
+      "sources": [
+        "mitm/PizzaHutBlockAD.amrs",
+        "mitm/PizzaHutReject.arrs"
+      ],
+      "encodedBytes": 35388
+    },
+    "starbucks": {
+      "path": "modules/StarbucksBlockAD.amod",
+      "primary": "mitm/StarbucksBlockAD.amrs",
+      "name": "星巴克中国去广告",
+      "description": "来源：@杏九 ｜ 移除开屏广告和推广弹窗，精简首页和「我的」页面，移除啡快和专星送点单页的顶部横幅。",
+      "sha256": "bb447db275e0e638a8c862a066dfe63f10f1082f8f02f702d3466ec5b4a457a2",
+      "sources": [
+        "mitm/StarbucksBlockAD.amrs"
+      ],
+      "encodedBytes": 63280
+    },
+    "walmart": {
+      "path": "modules/WalmartBlockAD.amod",
+      "primary": "mitm/WalmartBlockAD.amrs",
+      "name": "沃尔玛去广告",
+      "description": "来源：@杏九 ｜ 清理搜索广告及购物车推荐，支持新人三单和领购物卡入口开关。",
+      "sha256": "6068f7fa6f5c37fa7cd124d383780d11c107249f488b25ba2cd6c1f5666b93f0",
+      "sources": [
+        "mitm/WalmartBlockAD.amrs"
+      ],
+      "encodedBytes": 37207
     }
   }
 }
