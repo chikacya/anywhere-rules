@@ -778,6 +778,51 @@
         "mitm/XiaoHeiHeBlockAD.amrs"
       ],
       "encodedBytes": 13559
+    },
+    "haidilao": {
+      "path": "modules/HaidilaoBlockAD.amod",
+      "primary": "mitm/HaidilaoBlockAD.amrs",
+      "name": "海底捞去广告",
+      "description": "来源：@杏九 ｜ 清理开屏、首页广告位和会员活动弹窗。",
+      "sha256": "160d4af82b7eb804799e26e15ebf74a4842888e5b64f6420ca2af883a3f68b1a",
+      "sources": [
+        "mitm/HaidilaoBlockAD.amrs"
+      ],
+      "encodedBytes": 21001
+    },
+    "kfc": {
+      "path": "modules/KFCBlockAD.amod",
+      "primary": "mitm/KFCBlockAD.amrs",
+      "name": "肯德基去广告",
+      "description": "来源：@杏九 ｜ 净化开屏和弹窗，可配置首页推荐、点餐引导及会员中心等六项内容。",
+      "sha256": "0feacae9ffbd80d1e3ae0ea7db59a4099a2e2d1e04f84fd187f7221b14c026a5",
+      "sources": [
+        "mitm/KFCBlockAD.amrs",
+        "mitm/KFCReject.arrs"
+      ],
+      "encodedBytes": 38773
+    },
+    "poizon": {
+      "path": "modules/PoizonBlockAD.amod",
+      "primary": "mitm/PoizonBlockAD.amrs",
+      "name": "得物去广告",
+      "description": "来源：@杏九 ｜ 净化推广弹窗、购买页频道、搜索热词、订单推荐和个人页入口。",
+      "sha256": "01a8293fe431836be3204aebf45f36c8af307b0931ca4fa11c7516b459b282b6",
+      "sources": [
+        "mitm/PoizonBlockAD.amrs"
+      ],
+      "encodedBytes": 19856
+    },
+    "samsclub": {
+      "path": "modules/SamsClubBlockAD.amod",
+      "primary": "mitm/SamsClubBlockAD.amrs",
+      "name": "山姆去广告",
+      "description": "来源：@杏九 ｜ 清理首页营销模块、会员弹窗、搜索及购物车推荐。",
+      "sha256": "b4b761496590f63878602326a2333ea7cbbc2d89bb6db851c727645cc82bad63",
+      "sources": [
+        "mitm/SamsClubBlockAD.amrs"
+      ],
+      "encodedBytes": 29211
     }
   }
 }
