@@ -1,7 +1,7 @@
 # NAME: GFW
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: GFW 域名列表
-# RULES: 4494
+# RULES: 4534
 # SKIPPED: 3
 # SKIPPED-TYPES: UNKNOWN=3
 # SOURCES:
@@ -213,6 +213,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, annas-archive.gd
 2, annas-archive.gl
 2, annas-archive.pk
+2, anntw.com
 2, anobii.com
 2, anonfiles.com
 2, anonymouse.org
@@ -296,6 +297,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, asiansexdiary.com
 2, asiaone.com
 2, asiasociety.org
+2, asiatimes.com
 2, ask.com
 2, askstudent.com
 2, askynz.net
@@ -613,10 +615,12 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, bullogger.com
 2, bumingbai.net
 2, bunbunhk.com
+2, bunshun.jp
 2, busayari.com
 2, business-humanrights.org
 2, business.page
 2, businessinsider.com
+2, businessinsider.jp
 2, businesstoday.com.tw
 2, busu.org
 2, buygpt.pro
@@ -698,6 +702,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, cdn.softlayer.net
 2, cdn.statically.io
 2, cdninstagram.com
+2, cdns.com.tw
 2, cdp1998.org
 2, cdp2006.org
 2, cdpeu.org
@@ -739,6 +744,8 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, chenshan20042005.wordpress.com
 2, cherrysave.com
 2, chhongbi.org
+2, chiangraitimes.com
+2, chibanippo.co.jp
 2, chii.in
 2, china-mmm.net
 2, china-review.com.ua
@@ -796,6 +803,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, chromeexperiments.com
 2, chromestatus.com
 2, cht.com.tw
+2, chugoku-np.co.jp
 2, ci-en.jp
 2, cia.gov
 2, cici.com
@@ -851,6 +859,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, cnbbnews.wordpress.com
 2, cnbeta.com.tw
 2, cnd.org
+2, cnews.com.tw
 2, cnnews.chosun.com
 2, cnpolitics.org
 2, cnyes.com
@@ -1016,6 +1025,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, devpn.com
 2, devv.ai
 2, dh.net
+2, diamond.jp
 2, diaoyuislands.org
 2, digiland.tw
 2, digisfera.com
@@ -1534,6 +1544,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, global.bing.com
 2, global.ssl.fastly.net
 2, globaljihad.net
+2, globalnewstv.com.tw
 2, globalrescue.net
 2, globalvoices.org
 2, globalvoicesonline.org
@@ -1843,6 +1854,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, guangming.com.my
 2, guishan.org
 2, gumroad.com
+2, gunosy.com
 2, gunsamerica.com
 2, gutteruncensored.com
 2, gvlib.com
@@ -1949,6 +1961,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, hmvdigital.com
 2, hnjhj.com
 2, hojemacau.com.mo
+2, hokkaido-np.co.jp
 2, hola.com
 2, hola.org
 2, hole.thu.monster
@@ -2026,6 +2039,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, hyperbeam.com
 2, hyperrate.com
 2, hypothes.is
+2, i-meihua.com
 2, i-scmp.com
 2, i.111666.best
 2, i.lithium.com
@@ -2169,6 +2183,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, ixquick.com
 2, iyouport.com
 2, iyouport.org
+2, j-cast.com
 2, j.mp
 2, jable.tv
 2, jamestown.org
@@ -2190,6 +2205,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, javlibrary.com
 2, javmobile.net
 2, javseen.com
+2, jbpress.ismedia.jp
 2, jcpenney.com
 2, jex.com
 2, jgoodies.com
@@ -2236,6 +2252,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, kagyuoffice.org.tw
 2, kakao.com
 2, kanald.com.tr
+2, kanaloco.jp
 2, kannewyork.com
 2, kanshifang.com
 2, kantie.org
@@ -2273,6 +2290,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, kkbox.com
 2, kknews.cc
 2, knowyourmeme.com
+2, kobe-np.co.jp
 2, kobo.com
 2, kobobooks.com
 2, kompozer.net
@@ -2292,6 +2310,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, kwcg.ca
 2, kwongwah.com.my
 2, kxsw.life
+2, kyoto-np.co.jp
 2, kzaobao.com
 2, kzeng.info
 2, lab.skk.moe
@@ -2433,6 +2452,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, madthumbs.com
 2, mahjongsoul.com
 2, main-ecnpaper-economist.content.pugpig.com
+2, mainichi.jp
 2, maiplus.com
 2, makemymood.com
 2, mandiant.com
@@ -2694,7 +2714,9 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, newindianexpress.com
 2, newmitbbs.com
 2, news.ebc.net.tw
+2, news.livedoor.com
 2, news.mt.co.kr
+2, news.ntv.co.jp
 2, news.seehua.com
 2, news.tvbs.com.tw
 2, news.ycombinator.com
@@ -2702,8 +2724,10 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, news18.com
 2, newsancai.com
 2, newsblur.com
+2, newsdig.tbs.co.jp
 2, newshub.co.nz
 2, newsmax.com
+2, newspicks.com
 2, newstamago.com
 2, newstapa.org
 2, newstatesman.com
@@ -2733,6 +2757,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, nic.gov
 2, nicoseiga.jp
 2, nicovideo.jp
+2, nifty.com
 2, nightswatch.top
 2, nikke-en.com
 2, nikke-jp.com
@@ -2741,6 +2766,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, nikkei.com
 2, ninjaproxy.ninja
 2, nirsoft.net
+2, nishinippon.co.jp
 2, nitter.cc
 2, nitter.net
 2, niu.moe
@@ -2817,6 +2843,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, okayfreedom.com
 2, okcoin.com
 2, okex.com
+2, okinawatimes.co.jp
 2, okk.tw
 2, oklink.com
 2, okpool.me
@@ -2983,6 +3010,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, pinterest.ph
 2, pinterest.pt
 2, pinterest.se
+2, pinview.com.tw
 2, pixeldrain.com
 2, pixelqi.com
 2, pixiv.net
@@ -3052,6 +3080,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, presentation.new
 2, presentationzen.com
 2, president.ir
+2, president.jp
 2, presidentlee.tw
 2, prestige-av.com
 2, primevideo.com
@@ -3387,9 +3416,11 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, slides.com
 2, slides.new
 2, slideshare.net
+2, slownews.com
 2, slutmoonbeam.com
 2, sm-miracle.com
 2, smartdnsproxy.com
+2, smartnews.com
 2, smh.com.au
 2, smn.news
 2, snapseed.com
@@ -3569,6 +3600,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, taiwanjustice.net
 2, taiwanncf.org.tw
 2, taiwannews.com.tw
+2, taiwantimes.com.tw
 2, taiwantoday.tw
 2, taiwantt.org.tw
 2, talkatone.com
@@ -3583,6 +3615,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, tapatalk.com
 2, taptap.io
 2, tardigrade.io
+2, taronews.tw
 2, tarr.uspto.gov
 2, taup.net
 2, taweet.com
@@ -3624,6 +3657,9 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, tg-me.com
 2, tg.dev
 2, tgstat.com
+2, thaiexaminer.com
+2, thaipbsworld.com
+2, thaipublica.org
 2, the-sun.com
 2, theatlantic.com
 2, theatrum-belli.com
@@ -3774,6 +3810,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, token.im
 2, tokenlon.im
 2, tokenplus.app
+2, tokyo-np.co.jp
 2, tokyo-porn-tube.com
 2, tokyocn.com
 2, tomp3.cc
@@ -3914,6 +3951,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, twtkr.com
 2, twttr.com
 2, tx.me
+2, txbiz.tv-tokyo.co.jp
 2, tybio.com.tw
 2, tycool.com
 2, typepad.com
@@ -4299,6 +4337,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, www.websnapr.com
 2, www.xicons.org
 2, www.zensur.freerk.com
+2, www3.nhk.or.jp
 2, wxw.cat
 2, wxw.moe
 2, x-art.com
@@ -4405,6 +4444,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, yobit.net
 2, yobt.tv
 2, yogichen.org
+2, yomiuri.co.jp
 2, you-get.org
 2, you.com
 2, youjizz.com

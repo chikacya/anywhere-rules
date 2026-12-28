@@ -1,7 +1,7 @@
 # NAME: Ads_AWAvenue
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 秋风广告规则 AWAvenue
-# RULES: 977
+# RULES: 991
 # SKIPPED: 0
 # SOURCES:
 # - https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Surge.list
@@ -42,6 +42,7 @@ routing = 2
 2, ad.jia.360.cn
 2, ad.life.360.cn
 2, ad.maoyan.com
+2, ad.nbxskeji.com
 2, ad.partner.gifshow.com
 2, ad.player.baidu.com
 2, ad.qingting.fm
@@ -304,10 +305,12 @@ routing = 2
 2, c.bidtoolads.com
 2, c.etoolads.cn
 2, c.evidon.com
+2, c.gdt.qq.com
 2, c.gj.qq.com
 2, c.kuaiduizuoye.com
 2, c.sayhi.360.cn
 2, c2.gdt.qq.com
+2, c3.gdt.qq.com
 2, canvas-cdn.gdt.qq.com
 2, catalog.fjwhcbsh.com
 2, cbjs.baidu.com
@@ -706,6 +709,7 @@ routing = 2
 2, recmd-cmp.hismarttv.com
 2, recommend-drcn.hms.dbankcloud.cn
 2, report.dxunion.cn
+2, report.shunchangzhixing.com
 2, report.tencentmusic.com
 2, report.tv.kohesport.qq.com
 2, res.hubcloud.com.cn
@@ -737,6 +741,7 @@ routing = 2
 2, saxysec.com
 2, scs.openspeech.cn
 2, sdk-ab-config.qquanquan.com
+2, sdk-adx.shanghailingye.cn
 2, sdk-cache.video.ptqy.gitv.tv
 2, sdk-track.66mobi.com
 2, sdk.1rtb.net
@@ -760,6 +765,7 @@ routing = 2
 2, sdkconfig.ad.xiaomi.com
 2, sdkconfig.play.aiseet.atianqi.com
 2, sdkconfig.video.qq.com
+2, sdkg.fancyapi.com
 2, sdklog.zhangyuyidong.cn
 2, sdkoptedge.chinanetcenter.com
 2, sdkreport.e.qq.com
@@ -777,6 +783,7 @@ routing = 2
 2, service.vmos.cn
 2, sf16-static.i18n-pglstatp.com
 2, sf3-fe-tos.pglstatp-toutiao.com
+2, sf6-fe-tos.pglstatp-toutiao.com
 2, shihuo-new.log.shihuocdn.cn
 2, shihuo.log.shihuocdn.cn
 2, shouji.sogou.com
@@ -797,6 +804,7 @@ routing = 2
 2, stat.y.qq.com
 2, static-s.iqiyi.com
 2, static.ads-twitter.com
+2, static.fancyapi.com
 2, statichf.shihuocdn.cn
 2, statics.woozooo.com
 2, stats.wp.com
@@ -837,6 +845,7 @@ routing = 2
 2, tj.video.qq.com
 2, tk.anythinktech.com
 2, tk.statisticslinks.com
+2, tm.sigmob.cn
 2, tmead.y.qq.com
 2, tmeadcomm.y.qq.com
 2, tmfmazu-wangka.m.qq.com
@@ -873,6 +882,7 @@ routing = 2
 2, tracking-adnet.vivo.com.cn
 2, tracking.miui.com
 2, tracking.rus.miui.com
+2, tstatic.66mobi.com
 2, tuiguang.meitu.com
 2, tvapp.hpplay.cn
 2, tvuser-ch.cedock.com
@@ -888,6 +898,7 @@ routing = 2
 2, uedas.qidian.com
 2, uhabo.com
 2, ulog-sdk.gifshow.com
+2, ulog-sdk.ksapisrv.com
 2, ulogjs.gifshow.com
 2, ulogs.umeng.com
 2, ulogs.umengcloud.com
@@ -896,6 +907,7 @@ routing = 2
 2, umini.shujupie.com
 2, union-mlog.bigda.com
 2, union-record.oss-cn-zhangjiakou.aliyuncs.com
+2, union.eff.qq.com
 2, unityads.unity3d.com
 2, upc.zztfly.com
 2, update.avlyun.sec.miui.com
@@ -909,6 +921,7 @@ routing = 2
 2, v.110route.cn
 2, v.adintl.cn
 2, v.adx.hubcloud.com.cn
+2, v.gdt.qq.com
 2, v1-ad.video.yximgs.com
 2, v2-ad.video.yximgs.com
 2, v2-api-channel-launcher.hismarttv.com
@@ -917,6 +930,7 @@ routing = 2
 2, v2mi.gdt.qq.com
 2, v3-ad.video.yximgs.com
 2, v3.gdt.qq.com
+2, v3mi.gdt.qq.com
 2, vd6.l.qq.com
 2, vi.l.qq.com
 2, video-ad.sm.cn

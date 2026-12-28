@@ -1,7 +1,7 @@
 # NAME: ChinaDomain
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国大陆常见域名直连
-# RULES: 877
+# RULES: 924
 # SKIPPED: 4
 # SKIPPED-TYPES: DOMAIN-WILDCARD=1, USER-AGENT=3
 # SOURCES:
@@ -154,6 +154,7 @@ routing = 1
 2, hupu.com
 2, huya.com
 2, hwht.com
+2, hycdn.cn
 2, infoq.cn
 2, ipip.net
 2, jb51.net
@@ -251,6 +252,7 @@ routing = 1
 2, huxiu.com
 2, hwccpc.cn
 2, hwwt8.com
+2, hycdn.com
 2, iciba.com
 2, ifeng.com
 2, ip138.com
@@ -331,6 +333,8 @@ routing = 1
 2, 115cdn.com
 2, 115cdn.net
 2, 115img.com
+2, 123684.com
+2, 123865.com
 2, 123pan.com
 2, 163yun.com
 2, 360doc.com
@@ -450,6 +454,7 @@ routing = 1
 2, snssdk.com
 2, sohucs.com
 2, soulapp.cn
+2, ssrcdn.com
 2, suning.com
 2, szbdyd.com
 2, taobao.com
@@ -556,6 +561,7 @@ routing = 1
 2, keepcdn.com
 2, kms.03k.org
 2, ksosoft.com
+2, kuaishou.cn
 2, kwaicdn.com
 2, landian.vip
 2, leetcode.cn
@@ -569,6 +575,7 @@ routing = 1
 2, mojicdn.com
 2, myzaker.com
 2, netease.com
+2, nexitech.cn
 2, oneplus.net
 2, oppopay.com
 2, opposhop.cn
@@ -602,6 +609,7 @@ routing = 1
 2, alibtrip.com
 2, aligames.com
 2, aliyuncs.com
+2, allawnfs.com
 2, autonavi.com
 2, baidubce.com
 2, baidubcr.com
@@ -624,6 +632,7 @@ routing = 1
 2, cmfchina.com
 2, dangdang.com
 2, dbankcdn.com
+2, dbankedge.cn
 2, dcarlive.com
 2, dianping.com
 2, dingtalk.com
@@ -691,6 +700,7 @@ routing = 1
 2, alikunlun.com
 2, alikunlun.net
 2, alipaydev.com
+2, allawnofs.com
 2, assets.msn.cn
 2, bilicomic.com
 2, bilivideo.com
@@ -701,10 +711,12 @@ routing = 1
 2, caiyunapp.com
 2, caiyuncdn.com
 2, camera360.com
+2, cds.apple.com
 2, chaoxingv.com
 2, chazidian.com
 2, chinalive.com
 2, cloudglab.com
+2, dbankedge.net
 2, didialift.com
 2, dl.eccdnx.com
 2, docschina.org
@@ -731,6 +743,7 @@ routing = 1
 2, meitudata.com
 2, meitustat.com
 2, meixincdn.com
+2, mhystatic.com
 2, migucloud.com
 2, miguvideo.com
 2, miot-spec.org
@@ -784,6 +797,7 @@ routing = 1
 2, kuaishouzt.com
 2, leleketang.com
 2, lv.queniujq.cn
+2, mesu.apple.com
 2, oneplusbbs.com
 2, onlinedown.com
 2, openinstall.io
@@ -822,8 +836,10 @@ routing = 1
 2, landiannews.com
 2, leetcode-cn.com
 2, oceanengine.com
+2, oscdn.apple.com
 2, steam.ksyna.com
 2, steamserver.net
+2, swcdn.apple.com
 2, taopiaopiao.com
 2, toutiaopage.com
 2, xiaoaisound.com
@@ -842,6 +858,7 @@ routing = 1
 2, realmemobile.com
 2, segmentfault.com
 2, steam.clngaa.com
+2, swdist.apple.com
 2, tencent-cloud.cn
 2, tencentmusic.com
 2, toutiaocloud.com
@@ -865,6 +882,7 @@ routing = 1
 2, tencent-cloud.net
 2, toutiaostatic.com
 2, app.jianguoyun.com
+2, appldnld.apple.com
 2, chinanetcenter.com
 2, dl.pinyuncloud.com
 2, heytapdownload.com
@@ -874,16 +892,45 @@ routing = 1
 2, anticheatexpert.com
 2, assets1.xboxlive.cn
 2, assets2.xboxlive.cn
+2, cdsassets.apple.com
 2, cm.steampowered.com
 2, luckincoffeecdn.com
 2, ocsp.globalsign.com
+2, swcdn.g.aaplimg.com
+2, aod.itunes.apple.com
+2, autopatchcn.bhsr.com
 2, comet.jianguoyun.com
 2, ocsp2.globalsign.com
+2, adcdownload.apple.com
+2, cds-cdn.v.aaplimg.com
+2, download.parallels.cn
+2, mvod.itunes.apple.com
+2, updates.cdn-apple.com
 2, alibabausercontent.com
+2, appldnld.g.aaplimg.com
 2, cn.download.nvidia.com
 2, gstore.val.manlaxy.com
 2, media.cdn.queniuqe.com
+2, b.c2r.ts.cdn.office.net
 2, cdnstatic.tencentcs.com
+2, f.c2r.ts.cdn.office.net
+2, mirrors.huaweicloud.com
+2, officecdn.microsoft.com
+2, storeedge.microsoft.com
+2, iosapps.itunes.apple.com
+2, osxapps.itunes.apple.com
+2, autopatchcn.juequling.com
+2, devstreaming-cdn.apple.com
+2, download.windowsupdate.com
+2, officecdnmac.microsoft.com
+2, updates-http.cdn-apple.com
+2, download.prss.microsoft.com
 2, kingsoft-office-service.com
 2, challenges.cloudflare-cn.com
 2, dl.delivery.mp.microsoft.com
+2, download.developer.apple.com
+2, downloads.prss.microsoft.com
+2, iosapps.itunes.g.aaplimg.com
+2, osxapps.itunes.g.aaplimg.com
+2, streamingaudio.itunes.apple.com
+2, download.visualstudio.microsoft.com
