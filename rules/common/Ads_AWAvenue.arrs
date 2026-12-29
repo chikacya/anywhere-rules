@@ -1,7 +1,7 @@
 # NAME: Ads_AWAvenue
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 秋风广告规则 AWAvenue
-# RULES: 991
+# RULES: 1009
 # SKIPPED: 0
 # SOURCES:
 # - https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Surge.list
@@ -106,7 +106,6 @@ routing = 2
 2, ads.auctions.yahoo.com
 2, ads.cup.com.cn
 2, ads.finance.yahoo.com
-2, ads.google.cn
 2, ads.huan.tv
 2, ads.huantest.com
 2, ads.icloseli.cn
@@ -135,7 +134,6 @@ routing = 2
 2, adse.wsa.ximalaya.com
 2, adse.ximalaya.com
 2, adsebs.ximalaya.com
-2, adsense.google.cn
 2, adserver.unityads.unity3d.com
 2, adservice.google.com
 2, adservice.sigmob.cn
@@ -212,6 +210,7 @@ routing = 2
 2, analysis.yozocloud.cn
 2, analytics-api.samsunghealthcn.com
 2, analytics.adjust.cn
+2, analytics.map.qq.com
 2, analytics.oceanengine.com
 2, analytics.pinterest.com
 2, analytics.pointdrive.linkedin.com
@@ -219,6 +218,7 @@ routing = 2
 2, analytics.rayjump.com
 2, analytics.s3.amazonaws.com
 2, analytics.tiktok.com
+2, analytics.us.tiktok.com
 2, analytics.woozooo.com
 2, analyticsengine.s3.amazonaws.com
 2, analyze.lemurbrowser.com
@@ -281,6 +281,7 @@ routing = 2
 2, bdapi-in-ads.realmemobile.com
 2, bdapi.ads.oppomobile.com
 2, bdcdncnc.inter.71edge.com
+2, bdlog.tanx.com
 2, beacon-api.aliyuncs.com
 2, beacon.qq.com
 2, beaconcdn.qq.com
@@ -290,13 +291,14 @@ routing = 2
 2, bgg.baidu.com
 2, bianxian.com
 2, bid.shanghailingye.cn
-2, biz.weibo.com
 2, bj-td-menta-01-callback.advlion.com
 2, bj.ad.track.66mobi.com
 2, books-analytics-events.apple.com
 2, boost-cmp.hismarttv.com
 2, bootpreload.uve.weibo.com
+2, bootrealtime.uve.weibo.com
 2, brandadsstatic.vivo.com.cn
+2, brandvideo.biz.weibo.com
 2, browser.events.data.msn.cn
 2, browser.events.data.msn.com
 2, browsercfg-drcn.cloud.dbankcloud.cn
@@ -328,6 +330,7 @@ routing = 2
 2, cdn.ynuf.aliapp.org
 2, cfg.imtt.qq.com
 2, chat1.jd.com
+2, cheka.biz.weibo.com
 2, chiq-cloud.com
 2, ck.ads.oppomobile.com
 2, click.chinaliftoff.io
@@ -401,6 +404,7 @@ routing = 2
 2, events.reddit.com
 2, events.redditmedia.com
 2, eventv1.leidong.rayenergytech.com
+2, ex.m.jd.com
 2, fancyapi.com
 2, fclog.baidu.com
 2, feed-image.baidu.com
@@ -418,7 +422,6 @@ routing = 2
 2, g2.ganjing.world
 2, game.loveota.com
 2, gdfp.gifshow.com
-2, gemini.yahoo.com
 2, geo.yahoo.com
 2, getui.cn
 2, ggx.cmvideo.cn
@@ -480,6 +483,7 @@ routing = 2
 2, ifacelog.iqiyi.com
 2, ifs.tanx.com
 2, ii.gdt.qq.com
+2, im-x.jd.com
 2, image-ad.sm.cn
 2, image.hpplay.cn
 2, images.outbrainimg.com
@@ -509,6 +513,7 @@ routing = 2
 2, jpush.html5.qq.com
 2, jpush.io
 2, jswebcollects.kugou.com
+2, kadmimage.biz.weibo.com
 2, kde.qq.com
 2, kepler.jd.com
 2, kl.67it.com
@@ -695,6 +700,8 @@ routing = 2
 2, pms.mb.qq.com
 2, policy.video.ptqy.gitv.tv
 2, pos.baidu.com
+2, preload-click.uve.weibo.com
+2, preload-impression.uve.weibo.com
 2, prod-mediate-events.applovin.com
 2, prom-sdkv2.jysper.net
 2, promotion-partner.kuaishou.com
@@ -757,9 +764,12 @@ routing = 2
 2, sdk.markmedia.com.cn
 2, sdk.mobads.adwangmai.com
 2, sdk.zhangyuyidong.cn
+2, sdkaction.biz.weibo.com
 2, sdkapi.cloooud.com
 2, sdkapp.uve.weibo.com
 2, sdkauth.hpplay.cn
+2, sdkclick.biz.weibo.com
+2, sdkclick.uve.weibo.com
 2, sdkconf.avlyun.com
 2, sdkconfig.ad.intl.xiaomi.com
 2, sdkconfig.ad.xiaomi.com
@@ -767,6 +777,7 @@ routing = 2
 2, sdkconfig.video.qq.com
 2, sdkg.fancyapi.com
 2, sdklog.zhangyuyidong.cn
+2, sdkmonitor.biz.weibo.com
 2, sdkoptedge.chinanetcenter.com
 2, sdkreport.e.qq.com
 2, sdktmp.hubcloud.com.cn
@@ -777,6 +788,7 @@ routing = 2
 2, search5-search.ixigua.com
 2, securemetrics.apple.com
 2, securepubads.g.doubleclick.net
+2, seeds-sina.xycdn.com
 2, sensors-log.dongqiudi.com
 2, sentry.music.163.com
 2, service.changhong.upgrade2.huan.tv
@@ -784,6 +796,7 @@ routing = 2
 2, sf16-static.i18n-pglstatp.com
 2, sf3-fe-tos.pglstatp-toutiao.com
 2, sf6-fe-tos.pglstatp-toutiao.com
+2, sh.jd.com
 2, shihuo-new.log.shihuocdn.cn
 2, shihuo.log.shihuocdn.cn
 2, shouji.sogou.com
@@ -812,6 +825,7 @@ routing = 2
 2, stg-data.ads.heytapmobi.com
 2, stun.hitv.com
 2, success.ctobsnssdk.com
+2, sugar.zhihu.com
 2, supply.inmobicdn.net
 2, sv-video.play.aiseet.atianqi.com
 2, syh-imp.cdnjtzy.com
@@ -865,6 +879,7 @@ routing = 2
 2, tnc3-bjlgy.toutiaoapi.com
 2, tobapplog.ctobsnssdk.com
 2, toblog.ctobsnssdk.com
+2, toblog.volceapplog.com
 2, tpa-hcdn.iqiyi.com
 2, tpc.googlesyndication-cn.com
 2, tpc.googlesyndication.com
@@ -942,6 +957,7 @@ routing = 2
 2, virusinfo-cloudscan-cn.heytapmobi.com
 2, vlive.qqvideo.tc.qq.com
 2, volc.bj.ad.track.66mobi.com
+2, vs.biz.weibo.com
 2, vungle.com
 2, w.l.qq.com
 2, w1.askwai.com
@@ -949,6 +965,8 @@ routing = 2
 2, w1.kskwai.com
 2, watson.microsoft.com
 2, watson.telemetry.microsoft.com
+2, wbapp.mobile.sina.cn
+2, wbapp.uve.weibo.com
 2, wcp.taobao.com
 2, weather-analytics-events.apple.com
 2, weather-community-drcn.weather.dbankcloud.cn
