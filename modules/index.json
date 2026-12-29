@@ -247,13 +247,13 @@
       "path": "modules/JDPriceUnlock.amod",
       "primary": "mitm/JDPriceUnlock.amrs",
       "name": "京东比价",
-      "description": "来源：@wf021325 · @mw418 · @githubdulong ｜ 在京东商品页面展示价格历史与比价信息。",
-      "sha256": "e42eea71be8d3c9fc5d34e58bd00b486418bebd11d6b442a74639e9d5f2ee982",
+      "description": "来源：@chikacya ｜ 在京东商品页面展示价格历史与比价信息。",
+      "sha256": "c22664206e35005afcca4f3efbdaeaf7f404b20ef945d613343af16a0259688f",
       "sources": [
         "mitm/JDPriceUnlock.amrs",
         "mitm/JDReject.arrs"
       ],
-      "encodedBytes": 24398
+      "encodedBytes": 33321
     },
     "keep": {
       "path": "modules/KeepBlockAD.amod",
