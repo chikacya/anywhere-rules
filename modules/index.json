@@ -247,13 +247,13 @@
       "path": "modules/JDPriceUnlock.amod",
       "primary": "mitm/JDPriceUnlock.amrs",
       "name": "京东比价",
-      "description": "来源：@chikacya ｜ 在京东商品页面展示价格历史与比价信息。",
-      "sha256": "c22664206e35005afcca4f3efbdaeaf7f404b20ef945d613343af16a0259688f",
+      "description": "来源：@chikacya · @wf021325 · @mw418 · @githubdulong ｜ 在京东商品页面展示价格历史与比价信息。",
+      "sha256": "fe9f7089cc73f1a12d465fb27c9cbc65103b1fe120e32bcca97b83582bfa2260",
       "sources": [
         "mitm/JDPriceUnlock.amrs",
         "mitm/JDReject.arrs"
       ],
-      "encodedBytes": 33321
+      "encodedBytes": 33361
     },
     "keep": {
       "path": "modules/KeepBlockAD.amod",
@@ -868,6 +868,18 @@
         "mitm/WalmartBlockAD.amrs"
       ],
       "encodedBytes": 37207
+    },
+    "iringo-weatherkit-rewrite": {
+      "path": "modules/iRingoWeatherKitRewrite.amod",
+      "primary": "mitm/iRingoWeatherKitRewrite.amrs",
+      "name": "iRingo WeatherKit Rewrite",
+      "description": "来源：@VirgilClyne · @WordlessEcho · @001ProMax · @hhh2210 ｜ 切换 Apple 天气的天气预报和预警数据源。",
+      "sha256": "90e645b0f820aa036afdc2a70bb1ea9a4d93ebb61faedef5f44a75eb3bdaae22",
+      "sources": [
+        "mitm/iRingoWeatherKitRewrite.amrs",
+        "mitm/iRingoWeatherKitRewriteReject.arrs"
+      ],
+      "encodedBytes": 11508
     }
   }
 }
