@@ -1,7 +1,7 @@
 # NAME: Gemini
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: Google AI / Gemini / AI Studio / NotebookLM
-# RULES: 68
+# RULES: 69
 # SKIPPED: 0
 # SOURCES:
 # - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Gemini/Gemini.list
@@ -40,6 +40,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, appsgenaiserver-pa.clients6.google.com
 2, appsgenaiserver-pa.googleapis.com
 2, g.ai
+2, google.ai
 2, cloudaicompanion.googleapis.com
 2, cloudcode-pa.googleapis.com
 2, daily-cloudcode-pa.googleapis.com

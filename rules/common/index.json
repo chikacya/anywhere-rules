@@ -1,6 +1,6 @@
 {
   "total_files": 49,
-  "total_rules": 149447,
+  "total_rules": 149477,
   "total_skipped": 79,
   "files": [
     {
@@ -490,7 +490,7 @@
       "name": "Gemini",
       "description": "Google AI / Gemini / AI Studio / NotebookLM",
       "output_path": "common/Gemini.arrs",
-      "rule_count": 68,
+      "rule_count": 69,
       "skipped_count": 0,
       "unsupported_types": {},
       "sources": [
@@ -598,7 +598,7 @@
       "name": "Geosite_CN",
       "description": "Geosite 中国大陆域名规则",
       "output_path": "common/Geosite_CN.arrs",
-      "rule_count": 8599,
+      "rule_count": 8628,
       "skipped_count": 3,
       "unsupported_types": {
         "Regex": 3
