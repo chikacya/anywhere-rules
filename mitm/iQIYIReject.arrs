@@ -15,7 +15,7 @@ routing = 2
 2, a.ckm.iqiyi.com
 2, ad.m.iqiyi.com
 2, afp.iqiyi.com
-2, api.cupid.iqiyi.com
+2, cupid.iqiyi.com
 2, api.cupid.qiyi.com
 2, c.uaa.iqiyi.com
 2, cloudpush.iqiyi.com
@@ -32,7 +32,6 @@ routing = 2
 2, store.iqiyi.com
 2, tracker.sns.iqiyi.com
 2, yuedu.iqiyi.com
-2, msga.cupid.iqiyi.com
 2, nl.notice.iqiyi.com
 2, nl.rcd.iqiyi.com
 2, notice.iqiyi.com

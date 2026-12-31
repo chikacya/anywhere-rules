@@ -8,13 +8,18 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAIAAABoJHXvAAAAAXNSR0IArs4c6QAAAAl
 # 上游: fmz200/wool_scripts。
 
 name = 汽水音乐去广告
-hostname = webcast-open.douyin.com, beta-luna.douyin.com
+hostname = webcast-open.douyin.com, beta-luna.douyin.com, frontier-aweme-hl.snssdk.com, frontier-aweme.snssdk.com, frontier-quic-test.bytedance.com, mon.zijieapi.com, bds.snssdk.com, dm.bytedance.com, dm.pstatp.com, dm.toutiao.com, log.snssdk.com, s3a.pstatp.com, sdfp.snssdk.com, tosv.boe.byted.org, tosv.byted.org, extlog.snssdk.com, mssdk-bu.bytedance.com, toblog.ctobsnssdk.com, mssdk.volces.com, pangolin.snssdk.com, gromore.pangolin-sdk-toutiao.com, ether-pack.pangolin-sdk-toutiao.com, api-access.pangolin-sdk-toutiao.com, api-access.pangolin-sdk-toutiao0.com, api-access.pangolin-sdk-toutiao1.com, api-access.pangolin-sdk-toutiao2.com, api-access.pangolin-sdk-toutiao3.com, api-access.pangolin-sdk-toutiao4.com, api-access.pangolin-sdk-toutiao5.com, api-access.pangolin-sdk-toutiao6.com, api-access.pangolin-sdk-toutiao7.com, api-access.pangolin-sdk-toutiao8.com, api-access.pangolin-sdk-toutiao9.com, pglstatp-toutiao.com, lf-cdn-tos.bytescm.com
 
 0, 100, ^https://(?:webcast-open\.douyin\.com/webcast/openapi/feed/|beta-luna\.douyin\.com/luna/commerce/v2/commerce_info)\?, ZnVuY3Rpb24gcHJvY2VzcyhjdHgpIHsKICBBbnl3aGVyZS5yZXNwb25kKHsKICAgIHN0YXR1czogMjAwLAogICAgaGVhZGVyczogW1siQ29udGVudC1UeXBlIiwgImFwcGxpY2F0aW9uL2pzb24iXV0sCiAgICBib2R5OiAie30iCiAgfSk7Cn0K
 1, 5, ^https://beta-luna\.douyin\.com/luna/card\?, replace, $.card_items[0].priority_display, false
 1, 5, ^https://beta-luna\.douyin\.com/luna/card\?, replace, $.card_items[0].is_show, false
 1, 5, ^https://beta-luna\.douyin\.com/luna/card\?, replace, $.preview_guide, null
 1, 5, ^https://beta-luna\.douyin\.com/luna/more-panel\?, delete, $.blocks[1]
+0, 0, ^https?://(?:frontier-aweme-hl\.snssdk\.com|frontier-aweme\.snssdk\.com|frontier-quic-test\.bytedance\.com|mon\.zijieapi\.com|bds\.snssdk\.com|dm\.bytedance\.com|dm\.pstatp\.com|dm\.toutiao\.com|log\.snssdk\.com|s3a\.pstatp\.com|sdfp\.snssdk\.com|tosv\.boe\.byted\.org|tosv\.byted\.org|extlog\.snssdk\.com|mssdk-bu\.bytedance\.com|toblog\.ctobsnssdk\.com|mssdk\.volces\.com|pangolin\.snssdk\.com|gromore\.pangolin-sdk-toutiao\.com)(?::[0-9]+)?(?:[/?#]|$), 2, {}
+0, 0, ^https://ether-pack\.pangolin-sdk-toutiao\.com/union/endcard/, 2, {}
+0, 0, ^https://api-access\.pangolin-sdk-toutiao\d?\.com/api/ad/, 2, {}
+0, 0, ^https://sf\d+-fe-tos\.pglstatp-toutiao\.com/obj/ad-pattern/, 2, {}
+0, 0, ^https://lf-cdn-tos\.bytescm\.com/obj/static/ad/, 2, {}
 
 [Routing]
 # 汽水音乐去广告 - Anywhere Routing RuleSet

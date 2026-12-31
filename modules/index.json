@@ -201,12 +201,12 @@
       "primary": "mitm/iQIYIBlockAD.amrs",
       "name": "爱奇艺去广告",
       "description": "来源：@fmz200 ｜ 拦截爱奇艺部分广告请求，净化页面推广。",
-      "sha256": "ab8cd41fcf60f07dc99e2a79fe2b65c13fb94e4a22e84f7adf80c67b0b9a9d4b",
+      "sha256": "6a8e3ad6189c306d77f839b4c21af97fadc9f958d4261061d9cc8e200b797d2f",
       "sources": [
         "mitm/iQIYIBlockAD.amrs",
         "mitm/iQIYIReject.arrs"
       ],
-      "encodedBytes": 39661
+      "encodedBytes": 39862
     },
     "iringo-maps": {
       "path": "modules/iRingoMapsArg.amod",
@@ -295,12 +295,12 @@
       "primary": "mitm/MojiWeatherBlockAD.amrs",
       "name": "墨迹天气去广告",
       "description": "来源：@ddgksf2013 · @fmz200 ｜ 净化墨迹天气开屏及页面推广内容。",
-      "sha256": "6b83dac868f1b29aa90d0549bfe0687f2770361563363ac60b397dcdea4a0060",
+      "sha256": "a6d53a3e97c47afef328188c765b3555710c5428836fcb078073e07d3a6dd969",
       "sources": [
         "mitm/MojiWeatherBlockAD.amrs",
         "mitm/MojiWeatherReject.arrs"
       ],
-      "encodedBytes": 9769
+      "encodedBytes": 10055
     },
     "netease-cloudmusic": {
       "path": "modules/WangyiyunBlockADArg.amod",
@@ -354,12 +354,12 @@
       "primary": "mitm/QiShuiMusicBlockAD.amrs",
       "name": "汽水音乐去广告",
       "description": "来源：@fmz200 ｜ 精简汽水音乐直播推荐、会员弹窗及播放器推广。",
-      "sha256": "60bfcaaf9615cdc31382cae5ee2f1fa198c0a75485fce84272ed810e3c45caf4",
+      "sha256": "f04495afaa7cfb6404d2cc7171b0bf15589565e4c259c9b0f84f4f4d16917c4d",
       "sources": [
         "mitm/QiShuiMusicBlockAD.amrs",
         "mitm/QiShuiMusicReject.arrs"
       ],
-      "encodedBytes": 11616
+      "encodedBytes": 13905
     },
     "qq-music": {
       "path": "modules/QQMusicBlockAD.amod",
@@ -504,12 +504,12 @@
       "primary": "mitm/WeiboBlockAD.amrs",
       "name": "微博与 VVebo 去广告净化",
       "description": "来源：@fmz200 · @zmqcherish · @suiyuran · @chikacya ｜ 净化微博与 VVebo 的动态、信息流及页面推广。 可配置首页分组清理。 ｜ 补齐动态广告清理，恢复首页分组清理并减少无效处理。",
-      "sha256": "5e96c9e70ec71c6ac2a1100ef8b764a1a5bf9a4ca60532f6b15f0b31f9b056aa",
+      "sha256": "7b0d6c9b32c9aac099b233d5ee5184a06464b38146bea3dc3cce4d08d045b15f",
       "sources": [
         "mitm/WeiboBlockAD.amrs",
         "mitm/WeiboReject.arrs"
       ],
-      "encodedBytes": 136359
+      "encodedBytes": 136438
     },
     "wloc": {
       "path": "modules/AppleWLOCArg.amod",
@@ -573,11 +573,11 @@
       "primary": "mitm/YoudaoDictionaryBlockAD.amrs",
       "name": "网易有道词典去广告",
       "description": "来源：@fmz200 ｜ 净化网易有道词典开屏及页面推广。",
-      "sha256": "a19ad2497f401aaa77946a50a8a16178f97e162abb8b99765d9e356d4dfd2bb3",
+      "sha256": "8772ad9d88195ff185f35f9aaef949dd0cdcfba3b49cf64741d9b46b04d31cdd",
       "sources": [
         "mitm/YoudaoDictionaryBlockAD.amrs"
       ],
-      "encodedBytes": 14389
+      "encodedBytes": 23619
     },
     "youtube-enhance-full": {
       "path": "modules/YouTubeEnhanceDualSubsFull.amod",
