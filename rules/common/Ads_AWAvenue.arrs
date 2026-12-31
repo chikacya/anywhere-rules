@@ -1,7 +1,7 @@
 # NAME: Ads_AWAvenue
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 秋风广告规则 AWAvenue
-# RULES: 1009
+# RULES: 1020
 # SKIPPED: 0
 # SOURCES:
 # - https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Surge.list
@@ -293,6 +293,7 @@ routing = 2
 2, bid.shanghailingye.cn
 2, bj-td-menta-01-callback.advlion.com
 2, bj.ad.track.66mobi.com
+2, bjuser.jpush.cn
 2, books-analytics-events.apple.com
 2, boost-cmp.hismarttv.com
 2, bootpreload.uve.weibo.com
@@ -328,6 +329,8 @@ routing = 2
 2, cdn.iads.unitychina.cn
 2, cdn.liftoff-creatives.io
 2, cdn.ynuf.aliapp.org
+2, ce3e75d5-ipv6.jpush.cn
+2, ce3e75d5.jpush.cn
 2, cfg.imtt.qq.com
 2, chat1.jd.com
 2, cheka.biz.weibo.com
@@ -354,6 +357,7 @@ routing = 2
 2, conf.hpplay.cn
 2, config.chsmarttv.com
 2, config.inmobi.com
+2, config.jpush.cn
 2, config.unityads.unity3d.com
 2, cpc-service-square.aiclk.com
 2, cpro.baidustatic.com
@@ -484,6 +488,7 @@ routing = 2
 2, ifs.tanx.com
 2, ii.gdt.qq.com
 2, im-x.jd.com
+2, im64.jpush.cn
 2, image-ad.sm.cn
 2, image.hpplay.cn
 2, images.outbrainimg.com
@@ -507,9 +512,7 @@ routing = 2
 2, ixav-cse.avlyun.com
 2, iyfbodn.com
 2, janapi.jd.com
-2, jiguang.cn
 2, jp.ad.gameley.com
-2, jpush.cn
 2, jpush.html5.qq.com
 2, jpush.io
 2, jswebcollects.kugou.com
@@ -738,6 +741,7 @@ routing = 2
 2, rtb.adxsenmeng.com
 2, rtb.voiceads.cn
 2, s.amazon-adsystem.com
+2, s.jpush.cn
 2, s1.cdn-sg.advlion.com
 2, s8t.teads.tv
 2, saad.ms.zhangyue.net
@@ -801,6 +805,7 @@ routing = 2
 2, shihuo.log.shihuocdn.cn
 2, shouji.sogou.com
 2, sigmob.com
+2, sis-ipv6.jpush.cn
 2, skdisplay.jd.com
 2, sl.hpplay.cn
 2, slb-p2p.vcloud.ks-live.com
@@ -811,6 +816,8 @@ routing = 2
 2, sngmta.qq.com
 2, snowflake.qq.com
 2, ssapi.anythinktech.com
+2, ssp-sdk-api.jiguang.cn
+2, ssp-sdk-status.jiguang.cn
 2, ssp.cloooud.com
 2, staging-notify.sec.miui.com
 2, stat.dongqiudi.com
@@ -820,6 +827,8 @@ routing = 2
 2, static.fancyapi.com
 2, statichf.shihuocdn.cn
 2, statics.woozooo.com
+2, stats-ipv6.jpush.cn
+2, stats.jpush.cn
 2, stats.wp.com
 2, statsigapi.net
 2, stg-data.ads.heytapmobi.com
@@ -897,6 +906,7 @@ routing = 2
 2, tracking-adnet.vivo.com.cn
 2, tracking.miui.com
 2, tracking.rus.miui.com
+2, tsis.jpush.cn
 2, tstatic.66mobi.com
 2, tuiguang.meitu.com
 2, tvapp.hpplay.cn
@@ -931,6 +941,7 @@ routing = 2
 2, upgrade-update.hismarttv.com
 2, uranus.jd.com
 2, us.l.qq.com
+2, user.jpush.cn
 2, usr-api.aiclk.com
 2, utoken.umeng.com
 2, v.110route.cn

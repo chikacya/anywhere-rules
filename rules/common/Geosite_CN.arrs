@@ -2,8 +2,8 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: Geosite 中国大陆域名规则
 # GEOSITE-CODE: GEOLOCATION-CN
-# RULES: 8628
-# SOURCE-RULES: 8631
+# RULES: 8632
+# SOURCE-RULES: 8635
 # SKIPPED: 3
 # SKIPPED-TYPES: Regex=3
 # SOURCES:
@@ -1534,6 +1534,7 @@ routing = 1
 2, carnoc.com
 2, cas.cn
 2, casarte.com
+2, cass.cn
 2, cb.baidu.com
 2, cbern.com.cn
 2, cbinews.com
@@ -2864,6 +2865,7 @@ routing = 1
 2, eefocus.com
 2, eeo.com.cn
 2, eeyy.com
+2, effirst.com
 2, eflycloud.com
 2, efunds.com.cn
 2, egsea.com
@@ -5541,6 +5543,7 @@ routing = 1
 2, nga.cn
 2, ngabbs.com
 2, ngacn.cc
+2, ngarihealth.com
 2, nia-teams.com
 2, nic.xin
 2, nicaifu.com
@@ -5710,6 +5713,7 @@ routing = 1
 2, originalstatic.com
 2, originalvod.com
 2, osbdf.com
+2, oschina.cn
 2, oschina.net
 2, oshwhub.com
 2, oss-cn-beijing.aliyuncs.com

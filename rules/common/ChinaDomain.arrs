@@ -1,7 +1,7 @@
 # NAME: ChinaDomain
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国大陆常见域名直连
-# RULES: 924
+# RULES: 929
 # SKIPPED: 4
 # SKIPPED-TYPES: DOMAIN-WILDCARD=1, USER-AGENT=3
 # SOURCES:
@@ -391,8 +391,10 @@ routing = 1
 2, hemaos.com
 2, heytap.com
 2, huawei.com
+2, huazhu.com
 2, huolala.cn
 2, hwccpc.com
+2, hworld.com
 2, hwtrip.com
 2, i.dell.com
 2, ipanda.com
@@ -793,6 +795,7 @@ routing = 1
 2, guoguo-app.com
 2, heytapmobi.com
 2, hihonorcdn.com
+2, hypergryph.com
 2, icourse163.org
 2, kuaishouzt.com
 2, leleketang.com
@@ -845,6 +848,7 @@ routing = 1
 2, xiaoaisound.com
 2, xiaohongshu.com
 2, aicoinstorge.com
+2, api.deepseek.com
 2, baiducontent.com
 2, byted-static.com
 2, cailianpress.com
@@ -878,6 +882,7 @@ routing = 1
 2, fengkongcloud.com
 2, huoshanstatic.com
 2, pphimalayanrt.com
+2, servicewechat.com
 2, tencent-cloud.com
 2, tencent-cloud.net
 2, toutiaostatic.com
