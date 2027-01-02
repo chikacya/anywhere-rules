@@ -1,6 +1,6 @@
 {
   "total_files": 49,
-  "total_rules": 149651,
+  "total_rules": 149655,
   "total_skipped": 79,
   "files": [
     {
@@ -155,7 +155,7 @@
       "name": "AppleServices",
       "description": "苹果系统服务",
       "output_path": "common/AppleServices.arrs",
-      "rule_count": 17,
+      "rule_count": 21,
       "skipped_count": 8,
       "unsupported_types": {
         "PROCESS-NAME": 8

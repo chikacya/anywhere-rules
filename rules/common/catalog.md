@@ -15,7 +15,7 @@
 | AppleCN | 9 | 0 | 苹果中国和苹果 CDN 直连 | [common/AppleCN.arrs](./AppleCN.arrs) |
 | AppleProxy | 39 | 6 | 需要代理的苹果服务 | [common/AppleProxy.arrs](./AppleProxy.arrs) |
 | Apple | 44 | 23 | 苹果基础服务 | [common/Apple.arrs](./Apple.arrs) |
-| AppleServices | 17 | 8 | 苹果系统服务 | [common/AppleServices.arrs](./AppleServices.arrs) |
+| AppleServices | 21 | 8 | 苹果系统服务 | [common/AppleServices.arrs](./AppleServices.arrs) |
 | AppleMusic | 10 | 1 | Apple Music | [common/AppleMusic.arrs](./AppleMusic.arrs) |
 | Google | 25 | 0 | Google 服务 | [common/Google.arrs](./Google.arrs) |
 | YouTube | 14 | 0 | YouTube | [common/YouTube.arrs](./YouTube.arrs) |

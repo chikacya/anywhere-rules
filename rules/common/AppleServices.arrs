@@ -1,7 +1,7 @@
 # NAME: AppleServices
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 苹果系统服务
-# RULES: 17
+# RULES: 21
 # SKIPPED: 8
 # SKIPPED-TYPES: PROCESS-NAME=8
 # SOURCES:
@@ -26,3 +26,7 @@ icon-light = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAl
 2, organicfruitapps.com
 2, push-apple.com.akadns.net
 0, 17.0.0.0/8
+1, 2403:300:a42::/48
+1, 2403:300:a51::/48
+1, 2620:149:a44::/48
+1, 2a01:b740:a42::/48
